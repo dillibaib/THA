@@ -1,0 +1,2967 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: Demo App
+        - navigation [ref=e6]:
+          - button "Dashboard" [ref=e7]
+          - button "Claims" [active] [ref=e8]
+          - button "Users" [ref=e9]
+      - generic [ref=e10]:
+        - 'status "Connection status: Live" [ref=e11]':
+          - generic [ref=e13]: Live
+        - group "Theme and appearance settings" [ref=e14]:
+          - button "Switch to Blue theme" [pressed] [ref=e15]:
+            - generic [ref=e17]: ✓
+          - button "Switch to Teal theme" [ref=e18]
+          - button "Switch to Amber theme" [ref=e20]
+          - button "Switch to dark mode" [ref=e22]: 🌙
+        - generic [ref=e23]: Welcome, Admin User
+        - button "Logout" [ref=e24]
+    - main [ref=e25]:
+      - generic [ref=e27]:
+        - generic [ref=e29]:
+          - heading "Claims Management" [level=1] [ref=e30]
+          - generic [ref=e31]: 133 claims
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - generic [ref=e34]: Filter by status
+            - combobox "Filter claims by status" [ref=e35]:
+              - option "All Statuses"
+              - option "Submitted"
+              - option "Under Review"
+              - option "Approved" [selected]
+              - option "Rejected"
+              - option "Closed"
+          - generic [ref=e36]:
+            - generic [ref=e37]: Search by User ID
+            - textbox "Search claims by user ID" [ref=e38]:
+              - /placeholder: Search by User ID
+          - button "Clear Filters" [ref=e39]
+        - table [ref=e42]:
+          - rowgroup [ref=e43]:
+            - row "Claim ID User ID Incident Date Amount Status Actions" [ref=e44]:
+              - columnheader "Claim ID" [ref=e45]
+              - columnheader "User ID" [ref=e46]
+              - columnheader "Incident Date" [ref=e47]
+              - columnheader "Amount" [ref=e48]
+              - columnheader "Status" [ref=e49]
+              - columnheader "Actions" [ref=e50]
+          - rowgroup [ref=e51]:
+            - 'row "1c97e207 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,680.47 Claim status: Submitted Update Status View Details" [ref=e52]':
+              - cell "1c97e207 Copy full Claim ID" [ref=e53]:
+                - generic [ref=e54]:
+                  - code [ref=e55]: 1c97e207
+                  - button "Copy full Claim ID" [ref=e56]:
+                    - img [ref=e57]
+              - cell "9c630e7c Copy full User ID" [ref=e60]:
+                - generic [ref=e61]:
+                  - code [ref=e62]: 9c630e7c
+                  - button "Copy full User ID" [ref=e63]:
+                    - img [ref=e64]
+              - cell "Nov 26, 2026" [ref=e67]
+              - cell "$8,680.47" [ref=e68]
+              - 'cell "Claim status: Submitted" [ref=e69]':
+                - 'status "Claim status: Submitted" [ref=e70]': Submitted
+              - cell "Update Status View Details" [ref=e71]:
+                - generic [ref=e72]:
+                  - combobox "Update status for claim 1c97e207" [ref=e73]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e74]
+            - 'row "256116db Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,722.27 Claim status: Submitted Update Status View Details" [ref=e75]':
+              - cell "256116db Copy full Claim ID" [ref=e76]:
+                - generic [ref=e77]:
+                  - code [ref=e78]: 256116db
+                  - button "Copy full Claim ID" [ref=e79]:
+                    - img [ref=e80]
+              - cell "9c630e7c Copy full User ID" [ref=e83]:
+                - generic [ref=e84]:
+                  - code [ref=e85]: 9c630e7c
+                  - button "Copy full User ID" [ref=e86]:
+                    - img [ref=e87]
+              - cell "Nov 26, 2026" [ref=e90]
+              - cell "$6,722.27" [ref=e91]
+              - 'cell "Claim status: Submitted" [ref=e92]':
+                - 'status "Claim status: Submitted" [ref=e93]': Submitted
+              - cell "Update Status View Details" [ref=e94]:
+                - generic [ref=e95]:
+                  - combobox "Update status for claim 256116db" [ref=e96]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e97]
+            - 'row "00d0c436 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,494.45 Claim status: Submitted Update Status View Details" [ref=e98]':
+              - cell "00d0c436 Copy full Claim ID" [ref=e99]:
+                - generic [ref=e100]:
+                  - code [ref=e101]: 00d0c436
+                  - button "Copy full Claim ID" [ref=e102]:
+                    - img [ref=e103]
+              - cell "9c630e7c Copy full User ID" [ref=e106]:
+                - generic [ref=e107]:
+                  - code [ref=e108]: 9c630e7c
+                  - button "Copy full User ID" [ref=e109]:
+                    - img [ref=e110]
+              - cell "Nov 26, 2026" [ref=e113]
+              - cell "$5,494.45" [ref=e114]
+              - 'cell "Claim status: Submitted" [ref=e115]':
+                - 'status "Claim status: Submitted" [ref=e116]': Submitted
+              - cell "Update Status View Details" [ref=e117]:
+                - generic [ref=e118]:
+                  - combobox "Update status for claim 00d0c436" [ref=e119]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e120]
+            - 'row "bf910944 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,678.60 Claim status: Submitted Update Status View Details" [ref=e121]':
+              - cell "bf910944 Copy full Claim ID" [ref=e122]:
+                - generic [ref=e123]:
+                  - code [ref=e124]: bf910944
+                  - button "Copy full Claim ID" [ref=e125]:
+                    - img [ref=e126]
+              - cell "9c630e7c Copy full User ID" [ref=e129]:
+                - generic [ref=e130]:
+                  - code [ref=e131]: 9c630e7c
+                  - button "Copy full User ID" [ref=e132]:
+                    - img [ref=e133]
+              - cell "Nov 26, 2026" [ref=e136]
+              - cell "$8,678.60" [ref=e137]
+              - 'cell "Claim status: Submitted" [ref=e138]':
+                - 'status "Claim status: Submitted" [ref=e139]': Submitted
+              - cell "Update Status View Details" [ref=e140]:
+                - generic [ref=e141]:
+                  - combobox "Update status for claim bf910944" [ref=e142]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e143]
+            - 'row "fdc1e18b Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,130.60 Claim status: Submitted Update Status View Details" [ref=e144]':
+              - cell "fdc1e18b Copy full Claim ID" [ref=e145]:
+                - generic [ref=e146]:
+                  - code [ref=e147]: fdc1e18b
+                  - button "Copy full Claim ID" [ref=e148]:
+                    - img [ref=e149]
+              - cell "9c630e7c Copy full User ID" [ref=e152]:
+                - generic [ref=e153]:
+                  - code [ref=e154]: 9c630e7c
+                  - button "Copy full User ID" [ref=e155]:
+                    - img [ref=e156]
+              - cell "Nov 26, 2026" [ref=e159]
+              - cell "$6,130.60" [ref=e160]
+              - 'cell "Claim status: Submitted" [ref=e161]':
+                - 'status "Claim status: Submitted" [ref=e162]': Submitted
+              - cell "Update Status View Details" [ref=e163]:
+                - generic [ref=e164]:
+                  - combobox "Update status for claim fdc1e18b" [ref=e165]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e166]
+            - 'row "b8b7c1d6 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,136.35 Claim status: Submitted Update Status View Details" [ref=e167]':
+              - cell "b8b7c1d6 Copy full Claim ID" [ref=e168]:
+                - generic [ref=e169]:
+                  - code [ref=e170]: b8b7c1d6
+                  - button "Copy full Claim ID" [ref=e171]:
+                    - img [ref=e172]
+              - cell "9c630e7c Copy full User ID" [ref=e175]:
+                - generic [ref=e176]:
+                  - code [ref=e177]: 9c630e7c
+                  - button "Copy full User ID" [ref=e178]:
+                    - img [ref=e179]
+              - cell "Nov 26, 2026" [ref=e182]
+              - cell "$8,136.35" [ref=e183]
+              - 'cell "Claim status: Submitted" [ref=e184]':
+                - 'status "Claim status: Submitted" [ref=e185]': Submitted
+              - cell "Update Status View Details" [ref=e186]:
+                - generic [ref=e187]:
+                  - combobox "Update status for claim b8b7c1d6" [ref=e188]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e189]
+            - 'row "7d4329a0 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,669.26 Claim status: Submitted Update Status View Details" [ref=e190]':
+              - cell "7d4329a0 Copy full Claim ID" [ref=e191]:
+                - generic [ref=e192]:
+                  - code [ref=e193]: 7d4329a0
+                  - button "Copy full Claim ID" [ref=e194]:
+                    - img [ref=e195]
+              - cell "9c630e7c Copy full User ID" [ref=e198]:
+                - generic [ref=e199]:
+                  - code [ref=e200]: 9c630e7c
+                  - button "Copy full User ID" [ref=e201]:
+                    - img [ref=e202]
+              - cell "Nov 26, 2026" [ref=e205]
+              - cell "$5,669.26" [ref=e206]
+              - 'cell "Claim status: Submitted" [ref=e207]':
+                - 'status "Claim status: Submitted" [ref=e208]': Submitted
+              - cell "Update Status View Details" [ref=e209]:
+                - generic [ref=e210]:
+                  - combobox "Update status for claim 7d4329a0" [ref=e211]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e212]
+            - 'row "58f5855e Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,894.16 Claim status: Submitted Update Status View Details" [ref=e213]':
+              - cell "58f5855e Copy full Claim ID" [ref=e214]:
+                - generic [ref=e215]:
+                  - code [ref=e216]: 58f5855e
+                  - button "Copy full Claim ID" [ref=e217]:
+                    - img [ref=e218]
+              - cell "9c630e7c Copy full User ID" [ref=e221]:
+                - generic [ref=e222]:
+                  - code [ref=e223]: 9c630e7c
+                  - button "Copy full User ID" [ref=e224]:
+                    - img [ref=e225]
+              - cell "Nov 26, 2026" [ref=e228]
+              - cell "$7,894.16" [ref=e229]
+              - 'cell "Claim status: Submitted" [ref=e230]':
+                - 'status "Claim status: Submitted" [ref=e231]': Submitted
+              - cell "Update Status View Details" [ref=e232]:
+                - generic [ref=e233]:
+                  - combobox "Update status for claim 58f5855e" [ref=e234]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e235]
+            - 'row "55d81d17 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,997.58 Claim status: Submitted Update Status View Details" [ref=e236]':
+              - cell "55d81d17 Copy full Claim ID" [ref=e237]:
+                - generic [ref=e238]:
+                  - code [ref=e239]: 55d81d17
+                  - button "Copy full Claim ID" [ref=e240]:
+                    - img [ref=e241]
+              - cell "9c630e7c Copy full User ID" [ref=e244]:
+                - generic [ref=e245]:
+                  - code [ref=e246]: 9c630e7c
+                  - button "Copy full User ID" [ref=e247]:
+                    - img [ref=e248]
+              - cell "Nov 26, 2026" [ref=e251]
+              - cell "$5,997.58" [ref=e252]
+              - 'cell "Claim status: Submitted" [ref=e253]':
+                - 'status "Claim status: Submitted" [ref=e254]': Submitted
+              - cell "Update Status View Details" [ref=e255]:
+                - generic [ref=e256]:
+                  - combobox "Update status for claim 55d81d17" [ref=e257]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e258]
+            - 'row "86e1b8af Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,764.12 Claim status: Submitted Update Status View Details" [ref=e259]':
+              - cell "86e1b8af Copy full Claim ID" [ref=e260]:
+                - generic [ref=e261]:
+                  - code [ref=e262]: 86e1b8af
+                  - button "Copy full Claim ID" [ref=e263]:
+                    - img [ref=e264]
+              - cell "9c630e7c Copy full User ID" [ref=e267]:
+                - generic [ref=e268]:
+                  - code [ref=e269]: 9c630e7c
+                  - button "Copy full User ID" [ref=e270]:
+                    - img [ref=e271]
+              - cell "Nov 26, 2026" [ref=e274]
+              - cell "$8,764.12" [ref=e275]
+              - 'cell "Claim status: Submitted" [ref=e276]':
+                - 'status "Claim status: Submitted" [ref=e277]': Submitted
+              - cell "Update Status View Details" [ref=e278]:
+                - generic [ref=e279]:
+                  - combobox "Update status for claim 86e1b8af" [ref=e280]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e281]
+            - 'row "87f01ac4 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,615.35 Claim status: Under Review Update Status View Details" [ref=e282]':
+              - cell "87f01ac4 Copy full Claim ID" [ref=e283]:
+                - generic [ref=e284]:
+                  - code [ref=e285]: 87f01ac4
+                  - button "Copy full Claim ID" [ref=e286]:
+                    - img [ref=e287]
+              - cell "9c630e7c Copy full User ID" [ref=e290]:
+                - generic [ref=e291]:
+                  - code [ref=e292]: 9c630e7c
+                  - button "Copy full User ID" [ref=e293]:
+                    - img [ref=e294]
+              - cell "Nov 26, 2026" [ref=e297]
+              - cell "$5,615.35" [ref=e298]
+              - 'cell "Claim status: Under Review" [ref=e299]':
+                - 'status "Claim status: Under Review" [ref=e300]': Under Review
+              - cell "Update Status View Details" [ref=e301]:
+                - generic [ref=e302]:
+                  - combobox "Update status for claim 87f01ac4" [ref=e303]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e304]
+            - 'row "94b46576 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,712.63 Claim status: Under Review Update Status View Details" [ref=e305]':
+              - cell "94b46576 Copy full Claim ID" [ref=e306]:
+                - generic [ref=e307]:
+                  - code [ref=e308]: 94b46576
+                  - button "Copy full Claim ID" [ref=e309]:
+                    - img [ref=e310]
+              - cell "9c630e7c Copy full User ID" [ref=e313]:
+                - generic [ref=e314]:
+                  - code [ref=e315]: 9c630e7c
+                  - button "Copy full User ID" [ref=e316]:
+                    - img [ref=e317]
+              - cell "Nov 26, 2026" [ref=e320]
+              - cell "$8,712.63" [ref=e321]
+              - 'cell "Claim status: Under Review" [ref=e322]':
+                - 'status "Claim status: Under Review" [ref=e323]': Under Review
+              - cell "Update Status View Details" [ref=e324]:
+                - generic [ref=e325]:
+                  - combobox "Update status for claim 94b46576" [ref=e326]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e327]
+            - 'row "24b1c23a Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,431.84 Claim status: Submitted Update Status View Details" [ref=e328]':
+              - cell "24b1c23a Copy full Claim ID" [ref=e329]:
+                - generic [ref=e330]:
+                  - code [ref=e331]: 24b1c23a
+                  - button "Copy full Claim ID" [ref=e332]:
+                    - img [ref=e333]
+              - cell "9c630e7c Copy full User ID" [ref=e336]:
+                - generic [ref=e337]:
+                  - code [ref=e338]: 9c630e7c
+                  - button "Copy full User ID" [ref=e339]:
+                    - img [ref=e340]
+              - cell "Nov 26, 2026" [ref=e343]
+              - cell "$7,431.84" [ref=e344]
+              - 'cell "Claim status: Submitted" [ref=e345]':
+                - 'status "Claim status: Submitted" [ref=e346]': Submitted
+              - cell "Update Status View Details" [ref=e347]:
+                - generic [ref=e348]:
+                  - combobox "Update status for claim 24b1c23a" [ref=e349]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e350]
+            - 'row "9e8458d1 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,174.27 Claim status: Submitted Update Status View Details" [ref=e351]':
+              - cell "9e8458d1 Copy full Claim ID" [ref=e352]:
+                - generic [ref=e353]:
+                  - code [ref=e354]: 9e8458d1
+                  - button "Copy full Claim ID" [ref=e355]:
+                    - img [ref=e356]
+              - cell "9c630e7c Copy full User ID" [ref=e359]:
+                - generic [ref=e360]:
+                  - code [ref=e361]: 9c630e7c
+                  - button "Copy full User ID" [ref=e362]:
+                    - img [ref=e363]
+              - cell "Nov 26, 2026" [ref=e366]
+              - cell "$6,174.27" [ref=e367]
+              - 'cell "Claim status: Submitted" [ref=e368]':
+                - 'status "Claim status: Submitted" [ref=e369]': Submitted
+              - cell "Update Status View Details" [ref=e370]:
+                - generic [ref=e371]:
+                  - combobox "Update status for claim 9e8458d1" [ref=e372]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e373]
+            - 'row "f2c780e4 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,128.73 Claim status: Submitted Update Status View Details" [ref=e374]':
+              - cell "f2c780e4 Copy full Claim ID" [ref=e375]:
+                - generic [ref=e376]:
+                  - code [ref=e377]: f2c780e4
+                  - button "Copy full Claim ID" [ref=e378]:
+                    - img [ref=e379]
+              - cell "9c630e7c Copy full User ID" [ref=e382]:
+                - generic [ref=e383]:
+                  - code [ref=e384]: 9c630e7c
+                  - button "Copy full User ID" [ref=e385]:
+                    - img [ref=e386]
+              - cell "Nov 26, 2026" [ref=e389]
+              - cell "$6,128.73" [ref=e390]
+              - 'cell "Claim status: Submitted" [ref=e391]':
+                - 'status "Claim status: Submitted" [ref=e392]': Submitted
+              - cell "Update Status View Details" [ref=e393]:
+                - generic [ref=e394]:
+                  - combobox "Update status for claim f2c780e4" [ref=e395]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e396]
+            - 'row "f26ef480 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,492.39 Claim status: Submitted Update Status View Details" [ref=e397]':
+              - cell "f26ef480 Copy full Claim ID" [ref=e398]:
+                - generic [ref=e399]:
+                  - code [ref=e400]: f26ef480
+                  - button "Copy full Claim ID" [ref=e401]:
+                    - img [ref=e402]
+              - cell "9c630e7c Copy full User ID" [ref=e405]:
+                - generic [ref=e406]:
+                  - code [ref=e407]: 9c630e7c
+                  - button "Copy full User ID" [ref=e408]:
+                    - img [ref=e409]
+              - cell "Nov 26, 2026" [ref=e412]
+              - cell "$6,492.39" [ref=e413]
+              - 'cell "Claim status: Submitted" [ref=e414]':
+                - 'status "Claim status: Submitted" [ref=e415]': Submitted
+              - cell "Update Status View Details" [ref=e416]:
+                - generic [ref=e417]:
+                  - combobox "Update status for claim f26ef480" [ref=e418]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e419]
+            - 'row "1dfe6175 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,461.95 Claim status: Submitted Update Status View Details" [ref=e420]':
+              - cell "1dfe6175 Copy full Claim ID" [ref=e421]:
+                - generic [ref=e422]:
+                  - code [ref=e423]: 1dfe6175
+                  - button "Copy full Claim ID" [ref=e424]:
+                    - img [ref=e425]
+              - cell "9c630e7c Copy full User ID" [ref=e428]:
+                - generic [ref=e429]:
+                  - code [ref=e430]: 9c630e7c
+                  - button "Copy full User ID" [ref=e431]:
+                    - img [ref=e432]
+              - cell "Nov 26, 2026" [ref=e435]
+              - cell "$5,461.95" [ref=e436]
+              - 'cell "Claim status: Submitted" [ref=e437]':
+                - 'status "Claim status: Submitted" [ref=e438]': Submitted
+              - cell "Update Status View Details" [ref=e439]:
+                - generic [ref=e440]:
+                  - combobox "Update status for claim 1dfe6175" [ref=e441]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e442]
+            - 'row "6eb53bfd Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,497.21 Claim status: Under Review Update Status View Details" [ref=e443]':
+              - cell "6eb53bfd Copy full Claim ID" [ref=e444]:
+                - generic [ref=e445]:
+                  - code [ref=e446]: 6eb53bfd
+                  - button "Copy full Claim ID" [ref=e447]:
+                    - img [ref=e448]
+              - cell "9c630e7c Copy full User ID" [ref=e451]:
+                - generic [ref=e452]:
+                  - code [ref=e453]: 9c630e7c
+                  - button "Copy full User ID" [ref=e454]:
+                    - img [ref=e455]
+              - cell "Nov 26, 2026" [ref=e458]
+              - cell "$8,497.21" [ref=e459]
+              - 'cell "Claim status: Under Review" [ref=e460]':
+                - 'status "Claim status: Under Review" [ref=e461]': Under Review
+              - cell "Update Status View Details" [ref=e462]:
+                - generic [ref=e463]:
+                  - combobox "Update status for claim 6eb53bfd" [ref=e464]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e465]
+            - 'row "d834602e Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,814.26 Claim status: Under Review Update Status View Details" [ref=e466]':
+              - cell "d834602e Copy full Claim ID" [ref=e467]:
+                - generic [ref=e468]:
+                  - code [ref=e469]: d834602e
+                  - button "Copy full Claim ID" [ref=e470]:
+                    - img [ref=e471]
+              - cell "9c630e7c Copy full User ID" [ref=e474]:
+                - generic [ref=e475]:
+                  - code [ref=e476]: 9c630e7c
+                  - button "Copy full User ID" [ref=e477]:
+                    - img [ref=e478]
+              - cell "Nov 26, 2026" [ref=e481]
+              - cell "$6,814.26" [ref=e482]
+              - 'cell "Claim status: Under Review" [ref=e483]':
+                - 'status "Claim status: Under Review" [ref=e484]': Under Review
+              - cell "Update Status View Details" [ref=e485]:
+                - generic [ref=e486]:
+                  - combobox "Update status for claim d834602e" [ref=e487]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e488]
+            - 'row "426eda72 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,051.22 Claim status: Rejected Update Status View Details" [ref=e489]':
+              - cell "426eda72 Copy full Claim ID" [ref=e490]:
+                - generic [ref=e491]:
+                  - code [ref=e492]: 426eda72
+                  - button "Copy full Claim ID" [ref=e493]:
+                    - img [ref=e494]
+              - cell "9c630e7c Copy full User ID" [ref=e497]:
+                - generic [ref=e498]:
+                  - code [ref=e499]: 9c630e7c
+                  - button "Copy full User ID" [ref=e500]:
+                    - img [ref=e501]
+              - cell "Nov 26, 2026" [ref=e504]
+              - cell "$7,051.22" [ref=e505]
+              - 'cell "Claim status: Rejected" [ref=e506]':
+                - 'status "Claim status: Rejected" [ref=e507]': Rejected
+              - cell "Update Status View Details" [ref=e508]:
+                - generic [ref=e509]:
+                  - combobox "Update status for claim 426eda72" [ref=e510]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Closed"
+                  - button "View Details" [ref=e511]
+            - 'row "8adcba69 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,549.25 Claim status: Submitted Update Status View Details" [ref=e512]':
+              - cell "8adcba69 Copy full Claim ID" [ref=e513]:
+                - generic [ref=e514]:
+                  - code [ref=e515]: 8adcba69
+                  - button "Copy full Claim ID" [ref=e516]:
+                    - img [ref=e517]
+              - cell "9c630e7c Copy full User ID" [ref=e520]:
+                - generic [ref=e521]:
+                  - code [ref=e522]: 9c630e7c
+                  - button "Copy full User ID" [ref=e523]:
+                    - img [ref=e524]
+              - cell "Nov 26, 2026" [ref=e527]
+              - cell "$8,549.25" [ref=e528]
+              - 'cell "Claim status: Submitted" [ref=e529]':
+                - 'status "Claim status: Submitted" [ref=e530]': Submitted
+              - cell "Update Status View Details" [ref=e531]:
+                - generic [ref=e532]:
+                  - combobox "Update status for claim 8adcba69" [ref=e533]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e534]
+            - 'row "2cd25037 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,662.50 Claim status: Submitted Update Status View Details" [ref=e535]':
+              - cell "2cd25037 Copy full Claim ID" [ref=e536]:
+                - generic [ref=e537]:
+                  - code [ref=e538]: 2cd25037
+                  - button "Copy full Claim ID" [ref=e539]:
+                    - img [ref=e540]
+              - cell "9c630e7c Copy full User ID" [ref=e543]:
+                - generic [ref=e544]:
+                  - code [ref=e545]: 9c630e7c
+                  - button "Copy full User ID" [ref=e546]:
+                    - img [ref=e547]
+              - cell "Nov 26, 2026" [ref=e550]
+              - cell "$7,662.50" [ref=e551]
+              - 'cell "Claim status: Submitted" [ref=e552]':
+                - 'status "Claim status: Submitted" [ref=e553]': Submitted
+              - cell "Update Status View Details" [ref=e554]:
+                - generic [ref=e555]:
+                  - combobox "Update status for claim 2cd25037" [ref=e556]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e557]
+            - 'row "5d9c24c8 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,655.80 Claim status: Closed No status transitions available View Details" [ref=e558]':
+              - cell "5d9c24c8 Copy full Claim ID" [ref=e559]:
+                - generic [ref=e560]:
+                  - code [ref=e561]: 5d9c24c8
+                  - button "Copy full Claim ID" [ref=e562]:
+                    - img [ref=e563]
+              - cell "9c630e7c Copy full User ID" [ref=e566]:
+                - generic [ref=e567]:
+                  - code [ref=e568]: 9c630e7c
+                  - button "Copy full User ID" [ref=e569]:
+                    - img [ref=e570]
+              - cell "Nov 26, 2026" [ref=e573]
+              - cell "$6,655.80" [ref=e574]
+              - 'cell "Claim status: Closed" [ref=e575]':
+                - 'status "Claim status: Closed" [ref=e576]': Closed
+              - cell "No status transitions available View Details" [ref=e577]:
+                - generic [ref=e578]:
+                  - generic "No status transitions available" [ref=e579]: "--"
+                  - button "View Details" [ref=e580]
+            - 'row "8219772b Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,919.72 Claim status: Submitted Update Status View Details" [ref=e581]':
+              - cell "8219772b Copy full Claim ID" [ref=e582]:
+                - generic [ref=e583]:
+                  - code [ref=e584]: 8219772b
+                  - button "Copy full Claim ID" [ref=e585]:
+                    - img [ref=e586]
+              - cell "9c630e7c Copy full User ID" [ref=e589]:
+                - generic [ref=e590]:
+                  - code [ref=e591]: 9c630e7c
+                  - button "Copy full User ID" [ref=e592]:
+                    - img [ref=e593]
+              - cell "Nov 26, 2026" [ref=e596]
+              - cell "$6,919.72" [ref=e597]
+              - 'cell "Claim status: Submitted" [ref=e598]':
+                - 'status "Claim status: Submitted" [ref=e599]': Submitted
+              - cell "Update Status View Details" [ref=e600]:
+                - generic [ref=e601]:
+                  - combobox "Update status for claim 8219772b" [ref=e602]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e603]
+            - 'row "af427468 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,801.88 Claim status: Submitted Update Status View Details" [ref=e604]':
+              - cell "af427468 Copy full Claim ID" [ref=e605]:
+                - generic [ref=e606]:
+                  - code [ref=e607]: af427468
+                  - button "Copy full Claim ID" [ref=e608]:
+                    - img [ref=e609]
+              - cell "9c630e7c Copy full User ID" [ref=e612]:
+                - generic [ref=e613]:
+                  - code [ref=e614]: 9c630e7c
+                  - button "Copy full User ID" [ref=e615]:
+                    - img [ref=e616]
+              - cell "Nov 26, 2026" [ref=e619]
+              - cell "$5,801.88" [ref=e620]
+              - 'cell "Claim status: Submitted" [ref=e621]':
+                - 'status "Claim status: Submitted" [ref=e622]': Submitted
+              - cell "Update Status View Details" [ref=e623]:
+                - generic [ref=e624]:
+                  - combobox "Update status for claim af427468" [ref=e625]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e626]
+            - 'row "07a05c88 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,184.13 Claim status: Submitted Update Status View Details" [ref=e627]':
+              - cell "07a05c88 Copy full Claim ID" [ref=e628]:
+                - generic [ref=e629]:
+                  - code [ref=e630]: 07a05c88
+                  - button "Copy full Claim ID" [ref=e631]:
+                    - img [ref=e632]
+              - cell "9c630e7c Copy full User ID" [ref=e635]:
+                - generic [ref=e636]:
+                  - code [ref=e637]: 9c630e7c
+                  - button "Copy full User ID" [ref=e638]:
+                    - img [ref=e639]
+              - cell "Nov 26, 2026" [ref=e642]
+              - cell "$7,184.13" [ref=e643]
+              - 'cell "Claim status: Submitted" [ref=e644]':
+                - 'status "Claim status: Submitted" [ref=e645]': Submitted
+              - cell "Update Status View Details" [ref=e646]:
+                - generic [ref=e647]:
+                  - combobox "Update status for claim 07a05c88" [ref=e648]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e649]
+            - 'row "676dd0f5 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,582.65 Claim status: Submitted Update Status View Details" [ref=e650]':
+              - cell "676dd0f5 Copy full Claim ID" [ref=e651]:
+                - generic [ref=e652]:
+                  - code [ref=e653]: 676dd0f5
+                  - button "Copy full Claim ID" [ref=e654]:
+                    - img [ref=e655]
+              - cell "9c630e7c Copy full User ID" [ref=e658]:
+                - generic [ref=e659]:
+                  - code [ref=e660]: 9c630e7c
+                  - button "Copy full User ID" [ref=e661]:
+                    - img [ref=e662]
+              - cell "Nov 26, 2026" [ref=e665]
+              - cell "$5,582.65" [ref=e666]
+              - 'cell "Claim status: Submitted" [ref=e667]':
+                - 'status "Claim status: Submitted" [ref=e668]': Submitted
+              - cell "Update Status View Details" [ref=e669]:
+                - generic [ref=e670]:
+                  - combobox "Update status for claim 676dd0f5" [ref=e671]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e672]
+            - 'row "17f968de Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,932.32 Claim status: Submitted Update Status View Details" [ref=e673]':
+              - cell "17f968de Copy full Claim ID" [ref=e674]:
+                - generic [ref=e675]:
+                  - code [ref=e676]: 17f968de
+                  - button "Copy full Claim ID" [ref=e677]:
+                    - img [ref=e678]
+              - cell "9c630e7c Copy full User ID" [ref=e681]:
+                - generic [ref=e682]:
+                  - code [ref=e683]: 9c630e7c
+                  - button "Copy full User ID" [ref=e684]:
+                    - img [ref=e685]
+              - cell "Nov 26, 2026" [ref=e688]
+              - cell "$6,932.32" [ref=e689]
+              - 'cell "Claim status: Submitted" [ref=e690]':
+                - 'status "Claim status: Submitted" [ref=e691]': Submitted
+              - cell "Update Status View Details" [ref=e692]:
+                - generic [ref=e693]:
+                  - combobox "Update status for claim 17f968de" [ref=e694]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e695]
+            - 'row "b2838495 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,452.33 Claim status: Submitted Update Status View Details" [ref=e696]':
+              - cell "b2838495 Copy full Claim ID" [ref=e697]:
+                - generic [ref=e698]:
+                  - code [ref=e699]: b2838495
+                  - button "Copy full Claim ID" [ref=e700]:
+                    - img [ref=e701]
+              - cell "9c630e7c Copy full User ID" [ref=e704]:
+                - generic [ref=e705]:
+                  - code [ref=e706]: 9c630e7c
+                  - button "Copy full User ID" [ref=e707]:
+                    - img [ref=e708]
+              - cell "Nov 26, 2026" [ref=e711]
+              - cell "$5,452.33" [ref=e712]
+              - 'cell "Claim status: Submitted" [ref=e713]':
+                - 'status "Claim status: Submitted" [ref=e714]': Submitted
+              - cell "Update Status View Details" [ref=e715]:
+                - generic [ref=e716]:
+                  - combobox "Update status for claim b2838495" [ref=e717]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e718]
+            - 'row "c460d0f9 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,440.23 Claim status: Submitted Update Status View Details" [ref=e719]':
+              - cell "c460d0f9 Copy full Claim ID" [ref=e720]:
+                - generic [ref=e721]:
+                  - code [ref=e722]: c460d0f9
+                  - button "Copy full Claim ID" [ref=e723]:
+                    - img [ref=e724]
+              - cell "9c630e7c Copy full User ID" [ref=e727]:
+                - generic [ref=e728]:
+                  - code [ref=e729]: 9c630e7c
+                  - button "Copy full User ID" [ref=e730]:
+                    - img [ref=e731]
+              - cell "Nov 26, 2026" [ref=e734]
+              - cell "$7,440.23" [ref=e735]
+              - 'cell "Claim status: Submitted" [ref=e736]':
+                - 'status "Claim status: Submitted" [ref=e737]': Submitted
+              - cell "Update Status View Details" [ref=e738]:
+                - generic [ref=e739]:
+                  - combobox "Update status for claim c460d0f9" [ref=e740]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e741]
+            - 'row "efc9515f Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,509.70 Claim status: Submitted Update Status View Details" [ref=e742]':
+              - cell "efc9515f Copy full Claim ID" [ref=e743]:
+                - generic [ref=e744]:
+                  - code [ref=e745]: efc9515f
+                  - button "Copy full Claim ID" [ref=e746]:
+                    - img [ref=e747]
+              - cell "9c630e7c Copy full User ID" [ref=e750]:
+                - generic [ref=e751]:
+                  - code [ref=e752]: 9c630e7c
+                  - button "Copy full User ID" [ref=e753]:
+                    - img [ref=e754]
+              - cell "Nov 26, 2026" [ref=e757]
+              - cell "$8,509.70" [ref=e758]
+              - 'cell "Claim status: Submitted" [ref=e759]':
+                - 'status "Claim status: Submitted" [ref=e760]': Submitted
+              - cell "Update Status View Details" [ref=e761]:
+                - generic [ref=e762]:
+                  - combobox "Update status for claim efc9515f" [ref=e763]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e764]
+            - 'row "773ad87e Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,492.79 Claim status: Submitted Update Status View Details" [ref=e765]':
+              - cell "773ad87e Copy full Claim ID" [ref=e766]:
+                - generic [ref=e767]:
+                  - code [ref=e768]: 773ad87e
+                  - button "Copy full Claim ID" [ref=e769]:
+                    - img [ref=e770]
+              - cell "9c630e7c Copy full User ID" [ref=e773]:
+                - generic [ref=e774]:
+                  - code [ref=e775]: 9c630e7c
+                  - button "Copy full User ID" [ref=e776]:
+                    - img [ref=e777]
+              - cell "Nov 26, 2026" [ref=e780]
+              - cell "$8,492.79" [ref=e781]
+              - 'cell "Claim status: Submitted" [ref=e782]':
+                - 'status "Claim status: Submitted" [ref=e783]': Submitted
+              - cell "Update Status View Details" [ref=e784]:
+                - generic [ref=e785]:
+                  - combobox "Update status for claim 773ad87e" [ref=e786]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e787]
+            - 'row "cd9feaa3 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,938.83 Claim status: Submitted Update Status View Details" [ref=e788]':
+              - cell "cd9feaa3 Copy full Claim ID" [ref=e789]:
+                - generic [ref=e790]:
+                  - code [ref=e791]: cd9feaa3
+                  - button "Copy full Claim ID" [ref=e792]:
+                    - img [ref=e793]
+              - cell "9c630e7c Copy full User ID" [ref=e796]:
+                - generic [ref=e797]:
+                  - code [ref=e798]: 9c630e7c
+                  - button "Copy full User ID" [ref=e799]:
+                    - img [ref=e800]
+              - cell "Nov 26, 2026" [ref=e803]
+              - cell "$5,938.83" [ref=e804]
+              - 'cell "Claim status: Submitted" [ref=e805]':
+                - 'status "Claim status: Submitted" [ref=e806]': Submitted
+              - cell "Update Status View Details" [ref=e807]:
+                - generic [ref=e808]:
+                  - combobox "Update status for claim cd9feaa3" [ref=e809]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e810]
+            - 'row "d1486b4f Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,594.91 Claim status: Under Review Update Status View Details" [ref=e811]':
+              - cell "d1486b4f Copy full Claim ID" [ref=e812]:
+                - generic [ref=e813]:
+                  - code [ref=e814]: d1486b4f
+                  - button "Copy full Claim ID" [ref=e815]:
+                    - img [ref=e816]
+              - cell "9c630e7c Copy full User ID" [ref=e819]:
+                - generic [ref=e820]:
+                  - code [ref=e821]: 9c630e7c
+                  - button "Copy full User ID" [ref=e822]:
+                    - img [ref=e823]
+              - cell "Nov 26, 2026" [ref=e826]
+              - cell "$5,594.91" [ref=e827]
+              - 'cell "Claim status: Under Review" [ref=e828]':
+                - 'status "Claim status: Under Review" [ref=e829]': Under Review
+              - cell "Update Status View Details" [ref=e830]:
+                - generic [ref=e831]:
+                  - combobox "Update status for claim d1486b4f" [ref=e832]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e833]
+            - 'row "469081d4 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,217.42 Claim status: Under Review Update Status View Details" [ref=e834]':
+              - cell "469081d4 Copy full Claim ID" [ref=e835]:
+                - generic [ref=e836]:
+                  - code [ref=e837]: 469081d4
+                  - button "Copy full Claim ID" [ref=e838]:
+                    - img [ref=e839]
+              - cell "9c630e7c Copy full User ID" [ref=e842]:
+                - generic [ref=e843]:
+                  - code [ref=e844]: 9c630e7c
+                  - button "Copy full User ID" [ref=e845]:
+                    - img [ref=e846]
+              - cell "Nov 26, 2026" [ref=e849]
+              - cell "$6,217.42" [ref=e850]
+              - 'cell "Claim status: Under Review" [ref=e851]':
+                - 'status "Claim status: Under Review" [ref=e852]': Under Review
+              - cell "Update Status View Details" [ref=e853]:
+                - generic [ref=e854]:
+                  - combobox "Update status for claim 469081d4" [ref=e855]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e856]
+            - 'row "4bdc24b2 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,275.10 Claim status: Submitted Update Status View Details" [ref=e857]':
+              - cell "4bdc24b2 Copy full Claim ID" [ref=e858]:
+                - generic [ref=e859]:
+                  - code [ref=e860]: 4bdc24b2
+                  - button "Copy full Claim ID" [ref=e861]:
+                    - img [ref=e862]
+              - cell "9c630e7c Copy full User ID" [ref=e865]:
+                - generic [ref=e866]:
+                  - code [ref=e867]: 9c630e7c
+                  - button "Copy full User ID" [ref=e868]:
+                    - img [ref=e869]
+              - cell "Nov 26, 2026" [ref=e872]
+              - cell "$6,275.10" [ref=e873]
+              - 'cell "Claim status: Submitted" [ref=e874]':
+                - 'status "Claim status: Submitted" [ref=e875]': Submitted
+              - cell "Update Status View Details" [ref=e876]:
+                - generic [ref=e877]:
+                  - combobox "Update status for claim 4bdc24b2" [ref=e878]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e879]
+            - 'row "04b963da Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,454.93 Claim status: Submitted Update Status View Details" [ref=e880]':
+              - cell "04b963da Copy full Claim ID" [ref=e881]:
+                - generic [ref=e882]:
+                  - code [ref=e883]: 04b963da
+                  - button "Copy full Claim ID" [ref=e884]:
+                    - img [ref=e885]
+              - cell "9c630e7c Copy full User ID" [ref=e888]:
+                - generic [ref=e889]:
+                  - code [ref=e890]: 9c630e7c
+                  - button "Copy full User ID" [ref=e891]:
+                    - img [ref=e892]
+              - cell "Nov 26, 2026" [ref=e895]
+              - cell "$8,454.93" [ref=e896]
+              - 'cell "Claim status: Submitted" [ref=e897]':
+                - 'status "Claim status: Submitted" [ref=e898]': Submitted
+              - cell "Update Status View Details" [ref=e899]:
+                - generic [ref=e900]:
+                  - combobox "Update status for claim 04b963da" [ref=e901]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e902]
+            - 'row "6730aae8 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,023.23 Claim status: Submitted Update Status View Details" [ref=e903]':
+              - cell "6730aae8 Copy full Claim ID" [ref=e904]:
+                - generic [ref=e905]:
+                  - code [ref=e906]: 6730aae8
+                  - button "Copy full Claim ID" [ref=e907]:
+                    - img [ref=e908]
+              - cell "9c630e7c Copy full User ID" [ref=e911]:
+                - generic [ref=e912]:
+                  - code [ref=e913]: 9c630e7c
+                  - button "Copy full User ID" [ref=e914]:
+                    - img [ref=e915]
+              - cell "Nov 26, 2026" [ref=e918]
+              - cell "$7,023.23" [ref=e919]
+              - 'cell "Claim status: Submitted" [ref=e920]':
+                - 'status "Claim status: Submitted" [ref=e921]': Submitted
+              - cell "Update Status View Details" [ref=e922]:
+                - generic [ref=e923]:
+                  - combobox "Update status for claim 6730aae8" [ref=e924]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e925]
+            - 'row "b8b76844 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,947.77 Claim status: Submitted Update Status View Details" [ref=e926]':
+              - cell "b8b76844 Copy full Claim ID" [ref=e927]:
+                - generic [ref=e928]:
+                  - code [ref=e929]: b8b76844
+                  - button "Copy full Claim ID" [ref=e930]:
+                    - img [ref=e931]
+              - cell "9c630e7c Copy full User ID" [ref=e934]:
+                - generic [ref=e935]:
+                  - code [ref=e936]: 9c630e7c
+                  - button "Copy full User ID" [ref=e937]:
+                    - img [ref=e938]
+              - cell "Nov 26, 2026" [ref=e941]
+              - cell "$5,947.77" [ref=e942]
+              - 'cell "Claim status: Submitted" [ref=e943]':
+                - 'status "Claim status: Submitted" [ref=e944]': Submitted
+              - cell "Update Status View Details" [ref=e945]:
+                - generic [ref=e946]:
+                  - combobox "Update status for claim b8b76844" [ref=e947]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e948]
+            - 'row "4f78c6fc Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,248.19 Claim status: Submitted Update Status View Details" [ref=e949]':
+              - cell "4f78c6fc Copy full Claim ID" [ref=e950]:
+                - generic [ref=e951]:
+                  - code [ref=e952]: 4f78c6fc
+                  - button "Copy full Claim ID" [ref=e953]:
+                    - img [ref=e954]
+              - cell "9c630e7c Copy full User ID" [ref=e957]:
+                - generic [ref=e958]:
+                  - code [ref=e959]: 9c630e7c
+                  - button "Copy full User ID" [ref=e960]:
+                    - img [ref=e961]
+              - cell "Nov 26, 2026" [ref=e964]
+              - cell "$6,248.19" [ref=e965]
+              - 'cell "Claim status: Submitted" [ref=e966]':
+                - 'status "Claim status: Submitted" [ref=e967]': Submitted
+              - cell "Update Status View Details" [ref=e968]:
+                - generic [ref=e969]:
+                  - combobox "Update status for claim 4f78c6fc" [ref=e970]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e971]
+            - 'row "adb78e8a Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,095.66 Claim status: Under Review Update Status View Details" [ref=e972]':
+              - cell "adb78e8a Copy full Claim ID" [ref=e973]:
+                - generic [ref=e974]:
+                  - code [ref=e975]: adb78e8a
+                  - button "Copy full Claim ID" [ref=e976]:
+                    - img [ref=e977]
+              - cell "9c630e7c Copy full User ID" [ref=e980]:
+                - generic [ref=e981]:
+                  - code [ref=e982]: 9c630e7c
+                  - button "Copy full User ID" [ref=e983]:
+                    - img [ref=e984]
+              - cell "Nov 26, 2026" [ref=e987]
+              - cell "$7,095.66" [ref=e988]
+              - 'cell "Claim status: Under Review" [ref=e989]':
+                - 'status "Claim status: Under Review" [ref=e990]': Under Review
+              - cell "Update Status View Details" [ref=e991]:
+                - generic [ref=e992]:
+                  - combobox "Update status for claim adb78e8a" [ref=e993]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e994]
+            - 'row "bf00aacb Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,023.78 Claim status: Under Review Update Status View Details" [ref=e995]':
+              - cell "bf00aacb Copy full Claim ID" [ref=e996]:
+                - generic [ref=e997]:
+                  - code [ref=e998]: bf00aacb
+                  - button "Copy full Claim ID" [ref=e999]:
+                    - img [ref=e1000]
+              - cell "9c630e7c Copy full User ID" [ref=e1003]:
+                - generic [ref=e1004]:
+                  - code [ref=e1005]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1006]:
+                    - img [ref=e1007]
+              - cell "Nov 26, 2026" [ref=e1010]
+              - cell "$8,023.78" [ref=e1011]
+              - 'cell "Claim status: Under Review" [ref=e1012]':
+                - 'status "Claim status: Under Review" [ref=e1013]': Under Review
+              - cell "Update Status View Details" [ref=e1014]:
+                - generic [ref=e1015]:
+                  - combobox "Update status for claim bf00aacb" [ref=e1016]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e1017]
+            - 'row "807bd59d Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,165.32 Claim status: Rejected Update Status View Details" [ref=e1018]':
+              - cell "807bd59d Copy full Claim ID" [ref=e1019]:
+                - generic [ref=e1020]:
+                  - code [ref=e1021]: 807bd59d
+                  - button "Copy full Claim ID" [ref=e1022]:
+                    - img [ref=e1023]
+              - cell "9c630e7c Copy full User ID" [ref=e1026]:
+                - generic [ref=e1027]:
+                  - code [ref=e1028]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1029]:
+                    - img [ref=e1030]
+              - cell "Nov 26, 2026" [ref=e1033]
+              - cell "$6,165.32" [ref=e1034]
+              - 'cell "Claim status: Rejected" [ref=e1035]':
+                - 'status "Claim status: Rejected" [ref=e1036]': Rejected
+              - cell "Update Status View Details" [ref=e1037]:
+                - generic [ref=e1038]:
+                  - combobox "Update status for claim 807bd59d" [ref=e1039]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Closed"
+                  - button "View Details" [ref=e1040]
+            - 'row "7cd78f4f Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,108.87 Claim status: Submitted Update Status View Details" [ref=e1041]':
+              - cell "7cd78f4f Copy full Claim ID" [ref=e1042]:
+                - generic [ref=e1043]:
+                  - code [ref=e1044]: 7cd78f4f
+                  - button "Copy full Claim ID" [ref=e1045]:
+                    - img [ref=e1046]
+              - cell "9c630e7c Copy full User ID" [ref=e1049]:
+                - generic [ref=e1050]:
+                  - code [ref=e1051]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1052]:
+                    - img [ref=e1053]
+              - cell "Nov 26, 2026" [ref=e1056]
+              - cell "$7,108.87" [ref=e1057]
+              - 'cell "Claim status: Submitted" [ref=e1058]':
+                - 'status "Claim status: Submitted" [ref=e1059]': Submitted
+              - cell "Update Status View Details" [ref=e1060]:
+                - generic [ref=e1061]:
+                  - combobox "Update status for claim 7cd78f4f" [ref=e1062]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1063]
+            - 'row "2a661f70 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,736.30 Claim status: Submitted Update Status View Details" [ref=e1064]':
+              - cell "2a661f70 Copy full Claim ID" [ref=e1065]:
+                - generic [ref=e1066]:
+                  - code [ref=e1067]: 2a661f70
+                  - button "Copy full Claim ID" [ref=e1068]:
+                    - img [ref=e1069]
+              - cell "9c630e7c Copy full User ID" [ref=e1072]:
+                - generic [ref=e1073]:
+                  - code [ref=e1074]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1075]:
+                    - img [ref=e1076]
+              - cell "Nov 26, 2026" [ref=e1079]
+              - cell "$7,736.30" [ref=e1080]
+              - 'cell "Claim status: Submitted" [ref=e1081]':
+                - 'status "Claim status: Submitted" [ref=e1082]': Submitted
+              - cell "Update Status View Details" [ref=e1083]:
+                - generic [ref=e1084]:
+                  - combobox "Update status for claim 2a661f70" [ref=e1085]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1086]
+            - 'row "1b579c1b Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,756.96 Claim status: Closed No status transitions available View Details" [ref=e1087]':
+              - cell "1b579c1b Copy full Claim ID" [ref=e1088]:
+                - generic [ref=e1089]:
+                  - code [ref=e1090]: 1b579c1b
+                  - button "Copy full Claim ID" [ref=e1091]:
+                    - img [ref=e1092]
+              - cell "9c630e7c Copy full User ID" [ref=e1095]:
+                - generic [ref=e1096]:
+                  - code [ref=e1097]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1098]:
+                    - img [ref=e1099]
+              - cell "Nov 26, 2026" [ref=e1102]
+              - cell "$6,756.96" [ref=e1103]
+              - 'cell "Claim status: Closed" [ref=e1104]':
+                - 'status "Claim status: Closed" [ref=e1105]': Closed
+              - cell "No status transitions available View Details" [ref=e1106]:
+                - generic [ref=e1107]:
+                  - generic "No status transitions available" [ref=e1108]: "--"
+                  - button "View Details" [ref=e1109]
+            - 'row "b4812e5d Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,741.69 Claim status: Submitted Update Status View Details" [ref=e1110]':
+              - cell "b4812e5d Copy full Claim ID" [ref=e1111]:
+                - generic [ref=e1112]:
+                  - code [ref=e1113]: b4812e5d
+                  - button "Copy full Claim ID" [ref=e1114]:
+                    - img [ref=e1115]
+              - cell "9c630e7c Copy full User ID" [ref=e1118]:
+                - generic [ref=e1119]:
+                  - code [ref=e1120]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1121]:
+                    - img [ref=e1122]
+              - cell "Nov 26, 2026" [ref=e1125]
+              - cell "$5,741.69" [ref=e1126]
+              - 'cell "Claim status: Submitted" [ref=e1127]':
+                - 'status "Claim status: Submitted" [ref=e1128]': Submitted
+              - cell "Update Status View Details" [ref=e1129]:
+                - generic [ref=e1130]:
+                  - combobox "Update status for claim b4812e5d" [ref=e1131]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1132]
+            - 'row "8e809835 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,039.71 Claim status: Submitted Update Status View Details" [ref=e1133]':
+              - cell "8e809835 Copy full Claim ID" [ref=e1134]:
+                - generic [ref=e1135]:
+                  - code [ref=e1136]: "8e809835"
+                  - button "Copy full Claim ID" [ref=e1137]:
+                    - img [ref=e1138]
+              - cell "9c630e7c Copy full User ID" [ref=e1141]:
+                - generic [ref=e1142]:
+                  - code [ref=e1143]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1144]:
+                    - img [ref=e1145]
+              - cell "Nov 26, 2026" [ref=e1148]
+              - cell "$8,039.71" [ref=e1149]
+              - 'cell "Claim status: Submitted" [ref=e1150]':
+                - 'status "Claim status: Submitted" [ref=e1151]': Submitted
+              - cell "Update Status View Details" [ref=e1152]:
+                - generic [ref=e1153]:
+                  - combobox "Update status for claim 8e809835" [ref=e1154]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1155]
+            - 'row "0e71a6d4 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,919.17 Claim status: Submitted Update Status View Details" [ref=e1156]':
+              - cell "0e71a6d4 Copy full Claim ID" [ref=e1157]:
+                - generic [ref=e1158]:
+                  - code [ref=e1159]: 0e71a6d4
+                  - button "Copy full Claim ID" [ref=e1160]:
+                    - img [ref=e1161]
+              - cell "9c630e7c Copy full User ID" [ref=e1164]:
+                - generic [ref=e1165]:
+                  - code [ref=e1166]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1167]:
+                    - img [ref=e1168]
+              - cell "Nov 26, 2026" [ref=e1171]
+              - cell "$8,919.17" [ref=e1172]
+              - 'cell "Claim status: Submitted" [ref=e1173]':
+                - 'status "Claim status: Submitted" [ref=e1174]': Submitted
+              - cell "Update Status View Details" [ref=e1175]:
+                - generic [ref=e1176]:
+                  - combobox "Update status for claim 0e71a6d4" [ref=e1177]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1178]
+            - 'row "a790408f Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,123.79 Claim status: Submitted Update Status View Details" [ref=e1179]':
+              - cell "a790408f Copy full Claim ID" [ref=e1180]:
+                - generic [ref=e1181]:
+                  - code [ref=e1182]: a790408f
+                  - button "Copy full Claim ID" [ref=e1183]:
+                    - img [ref=e1184]
+              - cell "9c630e7c Copy full User ID" [ref=e1187]:
+                - generic [ref=e1188]:
+                  - code [ref=e1189]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1190]:
+                    - img [ref=e1191]
+              - cell "Nov 26, 2026" [ref=e1194]
+              - cell "$5,123.79" [ref=e1195]
+              - 'cell "Claim status: Submitted" [ref=e1196]':
+                - 'status "Claim status: Submitted" [ref=e1197]': Submitted
+              - cell "Update Status View Details" [ref=e1198]:
+                - generic [ref=e1199]:
+                  - combobox "Update status for claim a790408f" [ref=e1200]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1201]
+            - 'row "e9d35601 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $1,234.56 Claim status: Rejected Update Status View Details" [ref=e1202]':
+              - cell "e9d35601 Copy full Claim ID" [ref=e1203]:
+                - generic [ref=e1204]:
+                  - code [ref=e1205]: e9d35601
+                  - button "Copy full Claim ID" [ref=e1206]:
+                    - img [ref=e1207]
+              - cell "9c630e7c Copy full User ID" [ref=e1210]:
+                - generic [ref=e1211]:
+                  - code [ref=e1212]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1213]:
+                    - img [ref=e1214]
+              - cell "Nov 26, 2026" [ref=e1217]
+              - cell "$1,234.56" [ref=e1218]
+              - 'cell "Claim status: Rejected" [ref=e1219]':
+                - 'status "Claim status: Rejected" [ref=e1220]': Rejected
+              - cell "Update Status View Details" [ref=e1221]:
+                - generic [ref=e1222]:
+                  - combobox "Update status for claim e9d35601" [ref=e1223]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Closed"
+                  - button "View Details" [ref=e1224]
+            - 'row "fb1bbca2 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $1,234.56 Claim status: Submitted Update Status View Details" [ref=e1225]':
+              - cell "fb1bbca2 Copy full Claim ID" [ref=e1226]:
+                - generic [ref=e1227]:
+                  - code [ref=e1228]: fb1bbca2
+                  - button "Copy full Claim ID" [ref=e1229]:
+                    - img [ref=e1230]
+              - cell "9c630e7c Copy full User ID" [ref=e1233]:
+                - generic [ref=e1234]:
+                  - code [ref=e1235]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1236]:
+                    - img [ref=e1237]
+              - cell "Nov 26, 2026" [ref=e1240]
+              - cell "$1,234.56" [ref=e1241]
+              - 'cell "Claim status: Submitted" [ref=e1242]':
+                - 'status "Claim status: Submitted" [ref=e1243]': Submitted
+              - cell "Update Status View Details" [ref=e1244]:
+                - generic [ref=e1245]:
+                  - combobox "Update status for claim fb1bbca2" [ref=e1246]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1247]
+            - 'row "f8490dd2 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $1,234.56 Claim status: Under Review Update Status View Details" [ref=e1248]':
+              - cell "f8490dd2 Copy full Claim ID" [ref=e1249]:
+                - generic [ref=e1250]:
+                  - code [ref=e1251]: f8490dd2
+                  - button "Copy full Claim ID" [ref=e1252]:
+                    - img [ref=e1253]
+              - cell "9c630e7c Copy full User ID" [ref=e1256]:
+                - generic [ref=e1257]:
+                  - code [ref=e1258]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1259]:
+                    - img [ref=e1260]
+              - cell "Nov 26, 2026" [ref=e1263]
+              - cell "$1,234.56" [ref=e1264]
+              - 'cell "Claim status: Under Review" [ref=e1265]':
+                - 'status "Claim status: Under Review" [ref=e1266]': Under Review
+              - cell "Update Status View Details" [ref=e1267]:
+                - generic [ref=e1268]:
+                  - combobox "Update status for claim f8490dd2" [ref=e1269]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e1270]
+            - 'row "a40dcd6b Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $1,234.56 Claim status: Under Review Update Status View Details" [ref=e1271]':
+              - cell "a40dcd6b Copy full Claim ID" [ref=e1272]:
+                - generic [ref=e1273]:
+                  - code [ref=e1274]: a40dcd6b
+                  - button "Copy full Claim ID" [ref=e1275]:
+                    - img [ref=e1276]
+              - cell "9c630e7c Copy full User ID" [ref=e1279]:
+                - generic [ref=e1280]:
+                  - code [ref=e1281]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1282]:
+                    - img [ref=e1283]
+              - cell "Nov 26, 2026" [ref=e1286]
+              - cell "$1,234.56" [ref=e1287]
+              - 'cell "Claim status: Under Review" [ref=e1288]':
+                - 'status "Claim status: Under Review" [ref=e1289]': Under Review
+              - cell "Update Status View Details" [ref=e1290]:
+                - generic [ref=e1291]:
+                  - combobox "Update status for claim a40dcd6b" [ref=e1292]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e1293]
+            - 'row "3ac4d854 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $1,234.56 Claim status: Submitted Update Status View Details" [ref=e1294]':
+              - cell "3ac4d854 Copy full Claim ID" [ref=e1295]:
+                - generic [ref=e1296]:
+                  - code [ref=e1297]: 3ac4d854
+                  - button "Copy full Claim ID" [ref=e1298]:
+                    - img [ref=e1299]
+              - cell "9c630e7c Copy full User ID" [ref=e1302]:
+                - generic [ref=e1303]:
+                  - code [ref=e1304]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1305]:
+                    - img [ref=e1306]
+              - cell "Nov 26, 2026" [ref=e1309]
+              - cell "$1,234.56" [ref=e1310]
+              - 'cell "Claim status: Submitted" [ref=e1311]':
+                - 'status "Claim status: Submitted" [ref=e1312]': Submitted
+              - cell "Update Status View Details" [ref=e1313]:
+                - generic [ref=e1314]:
+                  - combobox "Update status for claim 3ac4d854" [ref=e1315]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1316]
+            - 'row "75d09b19 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $1,234.56 Claim status: Submitted Update Status View Details" [ref=e1317]':
+              - cell "75d09b19 Copy full Claim ID" [ref=e1318]:
+                - generic [ref=e1319]:
+                  - code [ref=e1320]: 75d09b19
+                  - button "Copy full Claim ID" [ref=e1321]:
+                    - img [ref=e1322]
+              - cell "9c630e7c Copy full User ID" [ref=e1325]:
+                - generic [ref=e1326]:
+                  - code [ref=e1327]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1328]:
+                    - img [ref=e1329]
+              - cell "Nov 26, 2026" [ref=e1332]
+              - cell "$1,234.56" [ref=e1333]
+              - 'cell "Claim status: Submitted" [ref=e1334]':
+                - 'status "Claim status: Submitted" [ref=e1335]': Submitted
+              - cell "Update Status View Details" [ref=e1336]:
+                - generic [ref=e1337]:
+                  - combobox "Update status for claim 75d09b19" [ref=e1338]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1339]
+            - 'row "1f559d48 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $4,321.09 Claim status: Submitted Update Status View Details" [ref=e1340]':
+              - cell "1f559d48 Copy full Claim ID" [ref=e1341]:
+                - generic [ref=e1342]:
+                  - code [ref=e1343]: 1f559d48
+                  - button "Copy full Claim ID" [ref=e1344]:
+                    - img [ref=e1345]
+              - cell "9c630e7c Copy full User ID" [ref=e1348]:
+                - generic [ref=e1349]:
+                  - code [ref=e1350]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1351]:
+                    - img [ref=e1352]
+              - cell "Nov 26, 2026" [ref=e1355]
+              - cell "$4,321.09" [ref=e1356]
+              - 'cell "Claim status: Submitted" [ref=e1357]':
+                - 'status "Claim status: Submitted" [ref=e1358]': Submitted
+              - cell "Update Status View Details" [ref=e1359]:
+                - generic [ref=e1360]:
+                  - combobox "Update status for claim 1f559d48" [ref=e1361]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1362]
+            - 'row "7e3f8de0 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $1,234.56 Claim status: Rejected Update Status View Details" [ref=e1363]':
+              - cell "7e3f8de0 Copy full Claim ID" [ref=e1364]:
+                - generic [ref=e1365]:
+                  - code [ref=e1366]: 7e3f8de0
+                  - button "Copy full Claim ID" [ref=e1367]:
+                    - img [ref=e1368]
+              - cell "9c630e7c Copy full User ID" [ref=e1371]:
+                - generic [ref=e1372]:
+                  - code [ref=e1373]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1374]:
+                    - img [ref=e1375]
+              - cell "Nov 26, 2026" [ref=e1378]
+              - cell "$1,234.56" [ref=e1379]
+              - 'cell "Claim status: Rejected" [ref=e1380]':
+                - 'status "Claim status: Rejected" [ref=e1381]': Rejected
+              - cell "Update Status View Details" [ref=e1382]:
+                - generic [ref=e1383]:
+                  - combobox "Update status for claim 7e3f8de0" [ref=e1384]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Closed"
+                  - button "View Details" [ref=e1385]
+            - 'row "429b2546 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $1,234.56 Claim status: Submitted Update Status View Details" [ref=e1386]':
+              - cell "429b2546 Copy full Claim ID" [ref=e1387]:
+                - generic [ref=e1388]:
+                  - code [ref=e1389]: 429b2546
+                  - button "Copy full Claim ID" [ref=e1390]:
+                    - img [ref=e1391]
+              - cell "9c630e7c Copy full User ID" [ref=e1394]:
+                - generic [ref=e1395]:
+                  - code [ref=e1396]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1397]:
+                    - img [ref=e1398]
+              - cell "Nov 26, 2026" [ref=e1401]
+              - cell "$1,234.56" [ref=e1402]
+              - 'cell "Claim status: Submitted" [ref=e1403]':
+                - 'status "Claim status: Submitted" [ref=e1404]': Submitted
+              - cell "Update Status View Details" [ref=e1405]:
+                - generic [ref=e1406]:
+                  - combobox "Update status for claim 429b2546" [ref=e1407]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1408]
+            - 'row "2c0a4452 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $1,234.56 Claim status: Under Review Update Status View Details" [ref=e1409]':
+              - cell "2c0a4452 Copy full Claim ID" [ref=e1410]:
+                - generic [ref=e1411]:
+                  - code [ref=e1412]: 2c0a4452
+                  - button "Copy full Claim ID" [ref=e1413]:
+                    - img [ref=e1414]
+              - cell "9c630e7c Copy full User ID" [ref=e1417]:
+                - generic [ref=e1418]:
+                  - code [ref=e1419]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1420]:
+                    - img [ref=e1421]
+              - cell "Nov 26, 2026" [ref=e1424]
+              - cell "$1,234.56" [ref=e1425]
+              - 'cell "Claim status: Under Review" [ref=e1426]':
+                - 'status "Claim status: Under Review" [ref=e1427]': Under Review
+              - cell "Update Status View Details" [ref=e1428]:
+                - generic [ref=e1429]:
+                  - combobox "Update status for claim 2c0a4452" [ref=e1430]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e1431]
+            - 'row "5011d02b Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $1,234.56 Claim status: Under Review Update Status View Details" [ref=e1432]':
+              - cell "5011d02b Copy full Claim ID" [ref=e1433]:
+                - generic [ref=e1434]:
+                  - code [ref=e1435]: 5011d02b
+                  - button "Copy full Claim ID" [ref=e1436]:
+                    - img [ref=e1437]
+              - cell "9c630e7c Copy full User ID" [ref=e1440]:
+                - generic [ref=e1441]:
+                  - code [ref=e1442]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1443]:
+                    - img [ref=e1444]
+              - cell "Nov 26, 2026" [ref=e1447]
+              - cell "$1,234.56" [ref=e1448]
+              - 'cell "Claim status: Under Review" [ref=e1449]':
+                - 'status "Claim status: Under Review" [ref=e1450]': Under Review
+              - cell "Update Status View Details" [ref=e1451]:
+                - generic [ref=e1452]:
+                  - combobox "Update status for claim 5011d02b" [ref=e1453]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e1454]
+            - 'row "3368ddde Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $1,234.56 Claim status: Submitted Update Status View Details" [ref=e1455]':
+              - cell "3368ddde Copy full Claim ID" [ref=e1456]:
+                - generic [ref=e1457]:
+                  - code [ref=e1458]: 3368ddde
+                  - button "Copy full Claim ID" [ref=e1459]:
+                    - img [ref=e1460]
+              - cell "9c630e7c Copy full User ID" [ref=e1463]:
+                - generic [ref=e1464]:
+                  - code [ref=e1465]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1466]:
+                    - img [ref=e1467]
+              - cell "Nov 26, 2026" [ref=e1470]
+              - cell "$1,234.56" [ref=e1471]
+              - 'cell "Claim status: Submitted" [ref=e1472]':
+                - 'status "Claim status: Submitted" [ref=e1473]': Submitted
+              - cell "Update Status View Details" [ref=e1474]:
+                - generic [ref=e1475]:
+                  - combobox "Update status for claim 3368ddde" [ref=e1476]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1477]
+            - 'row "c2924325 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $1,234.56 Claim status: Submitted Update Status View Details" [ref=e1478]':
+              - cell "c2924325 Copy full Claim ID" [ref=e1479]:
+                - generic [ref=e1480]:
+                  - code [ref=e1481]: c2924325
+                  - button "Copy full Claim ID" [ref=e1482]:
+                    - img [ref=e1483]
+              - cell "9c630e7c Copy full User ID" [ref=e1486]:
+                - generic [ref=e1487]:
+                  - code [ref=e1488]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1489]:
+                    - img [ref=e1490]
+              - cell "Nov 26, 2026" [ref=e1493]
+              - cell "$1,234.56" [ref=e1494]
+              - 'cell "Claim status: Submitted" [ref=e1495]':
+                - 'status "Claim status: Submitted" [ref=e1496]': Submitted
+              - cell "Update Status View Details" [ref=e1497]:
+                - generic [ref=e1498]:
+                  - combobox "Update status for claim c2924325" [ref=e1499]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1500]
+            - 'row "ca8da92b Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $4,321.09 Claim status: Submitted Update Status View Details" [ref=e1501]':
+              - cell "ca8da92b Copy full Claim ID" [ref=e1502]:
+                - generic [ref=e1503]:
+                  - code [ref=e1504]: ca8da92b
+                  - button "Copy full Claim ID" [ref=e1505]:
+                    - img [ref=e1506]
+              - cell "9c630e7c Copy full User ID" [ref=e1509]:
+                - generic [ref=e1510]:
+                  - code [ref=e1511]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1512]:
+                    - img [ref=e1513]
+              - cell "Nov 26, 2026" [ref=e1516]
+              - cell "$4,321.09" [ref=e1517]
+              - 'cell "Claim status: Submitted" [ref=e1518]':
+                - 'status "Claim status: Submitted" [ref=e1519]': Submitted
+              - cell "Update Status View Details" [ref=e1520]:
+                - generic [ref=e1521]:
+                  - combobox "Update status for claim ca8da92b" [ref=e1522]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1523]
+            - 'row "80255f34 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,556.45 Claim status: Submitted Update Status View Details" [ref=e1524]':
+              - cell "80255f34 Copy full Claim ID" [ref=e1525]:
+                - generic [ref=e1526]:
+                  - code [ref=e1527]: 80255f34
+                  - button "Copy full Claim ID" [ref=e1528]:
+                    - img [ref=e1529]
+              - cell "9c630e7c Copy full User ID" [ref=e1532]:
+                - generic [ref=e1533]:
+                  - code [ref=e1534]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1535]:
+                    - img [ref=e1536]
+              - cell "Nov 26, 2026" [ref=e1539]
+              - cell "$7,556.45" [ref=e1540]
+              - 'cell "Claim status: Submitted" [ref=e1541]':
+                - 'status "Claim status: Submitted" [ref=e1542]': Submitted
+              - cell "Update Status View Details" [ref=e1543]:
+                - generic [ref=e1544]:
+                  - combobox "Update status for claim 80255f34" [ref=e1545]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1546]
+            - 'row "2edb3251 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,241.87 Claim status: Submitted Update Status View Details" [ref=e1547]':
+              - cell "2edb3251 Copy full Claim ID" [ref=e1548]:
+                - generic [ref=e1549]:
+                  - code [ref=e1550]: 2edb3251
+                  - button "Copy full Claim ID" [ref=e1551]:
+                    - img [ref=e1552]
+              - cell "9c630e7c Copy full User ID" [ref=e1555]:
+                - generic [ref=e1556]:
+                  - code [ref=e1557]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1558]:
+                    - img [ref=e1559]
+              - cell "Nov 26, 2026" [ref=e1562]
+              - cell "$8,241.87" [ref=e1563]
+              - 'cell "Claim status: Submitted" [ref=e1564]':
+                - 'status "Claim status: Submitted" [ref=e1565]': Submitted
+              - cell "Update Status View Details" [ref=e1566]:
+                - generic [ref=e1567]:
+                  - combobox "Update status for claim 2edb3251" [ref=e1568]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1569]
+            - 'row "8cfb1e0b Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,897.72 Claim status: Under Review Update Status View Details" [ref=e1570]':
+              - cell "8cfb1e0b Copy full Claim ID" [ref=e1571]:
+                - generic [ref=e1572]:
+                  - code [ref=e1573]: 8cfb1e0b
+                  - button "Copy full Claim ID" [ref=e1574]:
+                    - img [ref=e1575]
+              - cell "9c630e7c Copy full User ID" [ref=e1578]:
+                - generic [ref=e1579]:
+                  - code [ref=e1580]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1581]:
+                    - img [ref=e1582]
+              - cell "Nov 26, 2026" [ref=e1585]
+              - cell "$7,897.72" [ref=e1586]
+              - 'cell "Claim status: Under Review" [ref=e1587]':
+                - 'status "Claim status: Under Review" [ref=e1588]': Under Review
+              - cell "Update Status View Details" [ref=e1589]:
+                - generic [ref=e1590]:
+                  - combobox "Update status for claim 8cfb1e0b" [ref=e1591]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e1592]
+            - 'row "a2c433f5 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,933.44 Claim status: Under Review Update Status View Details" [ref=e1593]':
+              - cell "a2c433f5 Copy full Claim ID" [ref=e1594]:
+                - generic [ref=e1595]:
+                  - code [ref=e1596]: a2c433f5
+                  - button "Copy full Claim ID" [ref=e1597]:
+                    - img [ref=e1598]
+              - cell "9c630e7c Copy full User ID" [ref=e1601]:
+                - generic [ref=e1602]:
+                  - code [ref=e1603]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1604]:
+                    - img [ref=e1605]
+              - cell "Nov 26, 2026" [ref=e1608]
+              - cell "$8,933.44" [ref=e1609]
+              - 'cell "Claim status: Under Review" [ref=e1610]':
+                - 'status "Claim status: Under Review" [ref=e1611]': Under Review
+              - cell "Update Status View Details" [ref=e1612]:
+                - generic [ref=e1613]:
+                  - combobox "Update status for claim a2c433f5" [ref=e1614]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e1615]
+            - 'row "212e1880 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,300.53 Claim status: Submitted Update Status View Details" [ref=e1616]':
+              - cell "212e1880 Copy full Claim ID" [ref=e1617]:
+                - generic [ref=e1618]:
+                  - code [ref=e1619]: "212e1880"
+                  - button "Copy full Claim ID" [ref=e1620]:
+                    - img [ref=e1621]
+              - cell "9c630e7c Copy full User ID" [ref=e1624]:
+                - generic [ref=e1625]:
+                  - code [ref=e1626]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1627]:
+                    - img [ref=e1628]
+              - cell "Nov 26, 2026" [ref=e1631]
+              - cell "$7,300.53" [ref=e1632]
+              - 'cell "Claim status: Submitted" [ref=e1633]':
+                - 'status "Claim status: Submitted" [ref=e1634]': Submitted
+              - cell "Update Status View Details" [ref=e1635]:
+                - generic [ref=e1636]:
+                  - combobox "Update status for claim 212e1880" [ref=e1637]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1638]
+            - 'row "d0aa6181 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,147.33 Claim status: Rejected Update Status View Details" [ref=e1639]':
+              - cell "d0aa6181 Copy full Claim ID" [ref=e1640]:
+                - generic [ref=e1641]:
+                  - code [ref=e1642]: d0aa6181
+                  - button "Copy full Claim ID" [ref=e1643]:
+                    - img [ref=e1644]
+              - cell "9c630e7c Copy full User ID" [ref=e1647]:
+                - generic [ref=e1648]:
+                  - code [ref=e1649]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1650]:
+                    - img [ref=e1651]
+              - cell "Nov 26, 2026" [ref=e1654]
+              - cell "$7,147.33" [ref=e1655]
+              - 'cell "Claim status: Rejected" [ref=e1656]':
+                - 'status "Claim status: Rejected" [ref=e1657]': Rejected
+              - cell "Update Status View Details" [ref=e1658]:
+                - generic [ref=e1659]:
+                  - combobox "Update status for claim d0aa6181" [ref=e1660]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Closed"
+                  - button "View Details" [ref=e1661]
+            - 'row "1028d46d Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,365.96 Claim status: Submitted Update Status View Details" [ref=e1662]':
+              - cell "1028d46d Copy full Claim ID" [ref=e1663]:
+                - generic [ref=e1664]:
+                  - code [ref=e1665]: 1028d46d
+                  - button "Copy full Claim ID" [ref=e1666]:
+                    - img [ref=e1667]
+              - cell "9c630e7c Copy full User ID" [ref=e1670]:
+                - generic [ref=e1671]:
+                  - code [ref=e1672]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1673]:
+                    - img [ref=e1674]
+              - cell "Nov 26, 2026" [ref=e1677]
+              - cell "$8,365.96" [ref=e1678]
+              - 'cell "Claim status: Submitted" [ref=e1679]':
+                - 'status "Claim status: Submitted" [ref=e1680]': Submitted
+              - cell "Update Status View Details" [ref=e1681]:
+                - generic [ref=e1682]:
+                  - combobox "Update status for claim 1028d46d" [ref=e1683]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1684]
+            - 'row "9d758711 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,720.25 Claim status: Submitted Update Status View Details" [ref=e1685]':
+              - cell "9d758711 Copy full Claim ID" [ref=e1686]:
+                - generic [ref=e1687]:
+                  - code [ref=e1688]: 9d758711
+                  - button "Copy full Claim ID" [ref=e1689]:
+                    - img [ref=e1690]
+              - cell "9c630e7c Copy full User ID" [ref=e1693]:
+                - generic [ref=e1694]:
+                  - code [ref=e1695]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1696]:
+                    - img [ref=e1697]
+              - cell "Nov 26, 2026" [ref=e1700]
+              - cell "$5,720.25" [ref=e1701]
+              - 'cell "Claim status: Submitted" [ref=e1702]':
+                - 'status "Claim status: Submitted" [ref=e1703]': Submitted
+              - cell "Update Status View Details" [ref=e1704]:
+                - generic [ref=e1705]:
+                  - combobox "Update status for claim 9d758711" [ref=e1706]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1707]
+            - 'row "16b2929e Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,271.87 Claim status: Closed No status transitions available View Details" [ref=e1708]':
+              - cell "16b2929e Copy full Claim ID" [ref=e1709]:
+                - generic [ref=e1710]:
+                  - code [ref=e1711]: 16b2929e
+                  - button "Copy full Claim ID" [ref=e1712]:
+                    - img [ref=e1713]
+              - cell "9c630e7c Copy full User ID" [ref=e1716]:
+                - generic [ref=e1717]:
+                  - code [ref=e1718]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1719]:
+                    - img [ref=e1720]
+              - cell "Nov 26, 2026" [ref=e1723]
+              - cell "$5,271.87" [ref=e1724]
+              - 'cell "Claim status: Closed" [ref=e1725]':
+                - 'status "Claim status: Closed" [ref=e1726]': Closed
+              - cell "No status transitions available View Details" [ref=e1727]:
+                - generic [ref=e1728]:
+                  - generic "No status transitions available" [ref=e1729]: "--"
+                  - button "View Details" [ref=e1730]
+            - 'row "d6a3a787 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,084.20 Claim status: Submitted Update Status View Details" [ref=e1731]':
+              - cell "d6a3a787 Copy full Claim ID" [ref=e1732]:
+                - generic [ref=e1733]:
+                  - code [ref=e1734]: d6a3a787
+                  - button "Copy full Claim ID" [ref=e1735]:
+                    - img [ref=e1736]
+              - cell "9c630e7c Copy full User ID" [ref=e1739]:
+                - generic [ref=e1740]:
+                  - code [ref=e1741]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1742]:
+                    - img [ref=e1743]
+              - cell "Nov 26, 2026" [ref=e1746]
+              - cell "$8,084.20" [ref=e1747]
+              - 'cell "Claim status: Submitted" [ref=e1748]':
+                - 'status "Claim status: Submitted" [ref=e1749]': Submitted
+              - cell "Update Status View Details" [ref=e1750]:
+                - generic [ref=e1751]:
+                  - combobox "Update status for claim d6a3a787" [ref=e1752]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1753]
+            - 'row "85d220a5 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,070.46 Claim status: Submitted Update Status View Details" [ref=e1754]':
+              - cell "85d220a5 Copy full Claim ID" [ref=e1755]:
+                - generic [ref=e1756]:
+                  - code [ref=e1757]: 85d220a5
+                  - button "Copy full Claim ID" [ref=e1758]:
+                    - img [ref=e1759]
+              - cell "9c630e7c Copy full User ID" [ref=e1762]:
+                - generic [ref=e1763]:
+                  - code [ref=e1764]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1765]:
+                    - img [ref=e1766]
+              - cell "Nov 26, 2026" [ref=e1769]
+              - cell "$6,070.46" [ref=e1770]
+              - 'cell "Claim status: Submitted" [ref=e1771]':
+                - 'status "Claim status: Submitted" [ref=e1772]': Submitted
+              - cell "Update Status View Details" [ref=e1773]:
+                - generic [ref=e1774]:
+                  - combobox "Update status for claim 85d220a5" [ref=e1775]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1776]
+            - 'row "a687c4f2 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,195.35 Claim status: Submitted Update Status View Details" [ref=e1777]':
+              - cell "a687c4f2 Copy full Claim ID" [ref=e1778]:
+                - generic [ref=e1779]:
+                  - code [ref=e1780]: a687c4f2
+                  - button "Copy full Claim ID" [ref=e1781]:
+                    - img [ref=e1782]
+              - cell "9c630e7c Copy full User ID" [ref=e1785]:
+                - generic [ref=e1786]:
+                  - code [ref=e1787]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1788]:
+                    - img [ref=e1789]
+              - cell "Nov 26, 2026" [ref=e1792]
+              - cell "$5,195.35" [ref=e1793]
+              - 'cell "Claim status: Submitted" [ref=e1794]':
+                - 'status "Claim status: Submitted" [ref=e1795]': Submitted
+              - cell "Update Status View Details" [ref=e1796]:
+                - generic [ref=e1797]:
+                  - combobox "Update status for claim a687c4f2" [ref=e1798]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1799]
+            - 'row "10d385a5 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,555.84 Claim status: Submitted Update Status View Details" [ref=e1800]':
+              - cell "10d385a5 Copy full Claim ID" [ref=e1801]:
+                - generic [ref=e1802]:
+                  - code [ref=e1803]: 10d385a5
+                  - button "Copy full Claim ID" [ref=e1804]:
+                    - img [ref=e1805]
+              - cell "9c630e7c Copy full User ID" [ref=e1808]:
+                - generic [ref=e1809]:
+                  - code [ref=e1810]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1811]:
+                    - img [ref=e1812]
+              - cell "Nov 26, 2026" [ref=e1815]
+              - cell "$5,555.84" [ref=e1816]
+              - 'cell "Claim status: Submitted" [ref=e1817]':
+                - 'status "Claim status: Submitted" [ref=e1818]': Submitted
+              - cell "Update Status View Details" [ref=e1819]:
+                - generic [ref=e1820]:
+                  - combobox "Update status for claim 10d385a5" [ref=e1821]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1822]
+            - 'row "8686006a Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,963.58 Claim status: Under Review Update Status View Details" [ref=e1823]':
+              - cell "8686006a Copy full Claim ID" [ref=e1824]:
+                - generic [ref=e1825]:
+                  - code [ref=e1826]: 8686006a
+                  - button "Copy full Claim ID" [ref=e1827]:
+                    - img [ref=e1828]
+              - cell "9c630e7c Copy full User ID" [ref=e1831]:
+                - generic [ref=e1832]:
+                  - code [ref=e1833]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1834]:
+                    - img [ref=e1835]
+              - cell "Nov 26, 2026" [ref=e1838]
+              - cell "$8,963.58" [ref=e1839]
+              - 'cell "Claim status: Under Review" [ref=e1840]':
+                - 'status "Claim status: Under Review" [ref=e1841]': Under Review
+              - cell "Update Status View Details" [ref=e1842]:
+                - generic [ref=e1843]:
+                  - combobox "Update status for claim 8686006a" [ref=e1844]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e1845]
+            - 'row "aa11f9e7 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,816.22 Claim status: Under Review Update Status View Details" [ref=e1846]':
+              - cell "aa11f9e7 Copy full Claim ID" [ref=e1847]:
+                - generic [ref=e1848]:
+                  - code [ref=e1849]: aa11f9e7
+                  - button "Copy full Claim ID" [ref=e1850]:
+                    - img [ref=e1851]
+              - cell "9c630e7c Copy full User ID" [ref=e1854]:
+                - generic [ref=e1855]:
+                  - code [ref=e1856]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1857]:
+                    - img [ref=e1858]
+              - cell "Nov 26, 2026" [ref=e1861]
+              - cell "$6,816.22" [ref=e1862]
+              - 'cell "Claim status: Under Review" [ref=e1863]':
+                - 'status "Claim status: Under Review" [ref=e1864]': Under Review
+              - cell "Update Status View Details" [ref=e1865]:
+                - generic [ref=e1866]:
+                  - combobox "Update status for claim aa11f9e7" [ref=e1867]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e1868]
+            - 'row "149509fa Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,144.52 Claim status: Submitted Update Status View Details" [ref=e1869]':
+              - cell "149509fa Copy full Claim ID" [ref=e1870]:
+                - generic [ref=e1871]:
+                  - code [ref=e1872]: 149509fa
+                  - button "Copy full Claim ID" [ref=e1873]:
+                    - img [ref=e1874]
+              - cell "9c630e7c Copy full User ID" [ref=e1877]:
+                - generic [ref=e1878]:
+                  - code [ref=e1879]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1880]:
+                    - img [ref=e1881]
+              - cell "Nov 26, 2026" [ref=e1884]
+              - cell "$5,144.52" [ref=e1885]
+              - 'cell "Claim status: Submitted" [ref=e1886]':
+                - 'status "Claim status: Submitted" [ref=e1887]': Submitted
+              - cell "Update Status View Details" [ref=e1888]:
+                - generic [ref=e1889]:
+                  - combobox "Update status for claim 149509fa" [ref=e1890]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1891]
+            - 'row "403d0b94 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,466.72 Claim status: Rejected Update Status View Details" [ref=e1892]':
+              - cell "403d0b94 Copy full Claim ID" [ref=e1893]:
+                - generic [ref=e1894]:
+                  - code [ref=e1895]: 403d0b94
+                  - button "Copy full Claim ID" [ref=e1896]:
+                    - img [ref=e1897]
+              - cell "9c630e7c Copy full User ID" [ref=e1900]:
+                - generic [ref=e1901]:
+                  - code [ref=e1902]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1903]:
+                    - img [ref=e1904]
+              - cell "Nov 26, 2026" [ref=e1907]
+              - cell "$8,466.72" [ref=e1908]
+              - 'cell "Claim status: Rejected" [ref=e1909]':
+                - 'status "Claim status: Rejected" [ref=e1910]': Rejected
+              - cell "Update Status View Details" [ref=e1911]:
+                - generic [ref=e1912]:
+                  - combobox "Update status for claim 403d0b94" [ref=e1913]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Closed"
+                  - button "View Details" [ref=e1914]
+            - 'row "0a85ebf9 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,050.30 Claim status: Submitted Update Status View Details" [ref=e1915]':
+              - cell "0a85ebf9 Copy full Claim ID" [ref=e1916]:
+                - generic [ref=e1917]:
+                  - code [ref=e1918]: 0a85ebf9
+                  - button "Copy full Claim ID" [ref=e1919]:
+                    - img [ref=e1920]
+              - cell "9c630e7c Copy full User ID" [ref=e1923]:
+                - generic [ref=e1924]:
+                  - code [ref=e1925]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1926]:
+                    - img [ref=e1927]
+              - cell "Nov 26, 2026" [ref=e1930]
+              - cell "$7,050.30" [ref=e1931]
+              - 'cell "Claim status: Submitted" [ref=e1932]':
+                - 'status "Claim status: Submitted" [ref=e1933]': Submitted
+              - cell "Update Status View Details" [ref=e1934]:
+                - generic [ref=e1935]:
+                  - combobox "Update status for claim 0a85ebf9" [ref=e1936]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1937]
+            - 'row "ce29e300 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,940.82 Claim status: Submitted Update Status View Details" [ref=e1938]':
+              - cell "ce29e300 Copy full Claim ID" [ref=e1939]:
+                - generic [ref=e1940]:
+                  - code [ref=e1941]: ce29e300
+                  - button "Copy full Claim ID" [ref=e1942]:
+                    - img [ref=e1943]
+              - cell "9c630e7c Copy full User ID" [ref=e1946]:
+                - generic [ref=e1947]:
+                  - code [ref=e1948]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1949]:
+                    - img [ref=e1950]
+              - cell "Nov 26, 2026" [ref=e1953]
+              - cell "$6,940.82" [ref=e1954]
+              - 'cell "Claim status: Submitted" [ref=e1955]':
+                - 'status "Claim status: Submitted" [ref=e1956]': Submitted
+              - cell "Update Status View Details" [ref=e1957]:
+                - generic [ref=e1958]:
+                  - combobox "Update status for claim ce29e300" [ref=e1959]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e1960]
+            - 'row "333b3898 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,162.10 Claim status: Closed No status transitions available View Details" [ref=e1961]':
+              - cell "333b3898 Copy full Claim ID" [ref=e1962]:
+                - generic [ref=e1963]:
+                  - code [ref=e1964]: 333b3898
+                  - button "Copy full Claim ID" [ref=e1965]:
+                    - img [ref=e1966]
+              - cell "9c630e7c Copy full User ID" [ref=e1969]:
+                - generic [ref=e1970]:
+                  - code [ref=e1971]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1972]:
+                    - img [ref=e1973]
+              - cell "Nov 26, 2026" [ref=e1976]
+              - cell "$7,162.10" [ref=e1977]
+              - 'cell "Claim status: Closed" [ref=e1978]':
+                - 'status "Claim status: Closed" [ref=e1979]': Closed
+              - cell "No status transitions available View Details" [ref=e1980]:
+                - generic [ref=e1981]:
+                  - generic "No status transitions available" [ref=e1982]: "--"
+                  - button "View Details" [ref=e1983]
+            - 'row "027448ff Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,263.42 Claim status: Submitted Update Status View Details" [ref=e1984]':
+              - cell "027448ff Copy full Claim ID" [ref=e1985]:
+                - generic [ref=e1986]:
+                  - code [ref=e1987]: 027448ff
+                  - button "Copy full Claim ID" [ref=e1988]:
+                    - img [ref=e1989]
+              - cell "9c630e7c Copy full User ID" [ref=e1992]:
+                - generic [ref=e1993]:
+                  - code [ref=e1994]: 9c630e7c
+                  - button "Copy full User ID" [ref=e1995]:
+                    - img [ref=e1996]
+              - cell "Nov 26, 2026" [ref=e1999]
+              - cell "$6,263.42" [ref=e2000]
+              - 'cell "Claim status: Submitted" [ref=e2001]':
+                - 'status "Claim status: Submitted" [ref=e2002]': Submitted
+              - cell "Update Status View Details" [ref=e2003]:
+                - generic [ref=e2004]:
+                  - combobox "Update status for claim 027448ff" [ref=e2005]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2006]
+            - 'row "b3a7af04 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,174.76 Claim status: Submitted Update Status View Details" [ref=e2007]':
+              - cell "b3a7af04 Copy full Claim ID" [ref=e2008]:
+                - generic [ref=e2009]:
+                  - code [ref=e2010]: b3a7af04
+                  - button "Copy full Claim ID" [ref=e2011]:
+                    - img [ref=e2012]
+              - cell "9c630e7c Copy full User ID" [ref=e2015]:
+                - generic [ref=e2016]:
+                  - code [ref=e2017]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2018]:
+                    - img [ref=e2019]
+              - cell "Nov 26, 2026" [ref=e2022]
+              - cell "$8,174.76" [ref=e2023]
+              - 'cell "Claim status: Submitted" [ref=e2024]':
+                - 'status "Claim status: Submitted" [ref=e2025]': Submitted
+              - cell "Update Status View Details" [ref=e2026]:
+                - generic [ref=e2027]:
+                  - combobox "Update status for claim b3a7af04" [ref=e2028]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2029]
+            - 'row "e6e0f18d Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,694.42 Claim status: Submitted Update Status View Details" [ref=e2030]':
+              - cell "e6e0f18d Copy full Claim ID" [ref=e2031]:
+                - generic [ref=e2032]:
+                  - code [ref=e2033]: e6e0f18d
+                  - button "Copy full Claim ID" [ref=e2034]:
+                    - img [ref=e2035]
+              - cell "9c630e7c Copy full User ID" [ref=e2038]:
+                - generic [ref=e2039]:
+                  - code [ref=e2040]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2041]:
+                    - img [ref=e2042]
+              - cell "Nov 26, 2026" [ref=e2045]
+              - cell "$8,694.42" [ref=e2046]
+              - 'cell "Claim status: Submitted" [ref=e2047]':
+                - 'status "Claim status: Submitted" [ref=e2048]': Submitted
+              - cell "Update Status View Details" [ref=e2049]:
+                - generic [ref=e2050]:
+                  - combobox "Update status for claim e6e0f18d" [ref=e2051]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2052]
+            - 'row "a8204dc7 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,210.70 Claim status: Submitted Update Status View Details" [ref=e2053]':
+              - cell "a8204dc7 Copy full Claim ID" [ref=e2054]:
+                - generic [ref=e2055]:
+                  - code [ref=e2056]: a8204dc7
+                  - button "Copy full Claim ID" [ref=e2057]:
+                    - img [ref=e2058]
+              - cell "9c630e7c Copy full User ID" [ref=e2061]:
+                - generic [ref=e2062]:
+                  - code [ref=e2063]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2064]:
+                    - img [ref=e2065]
+              - cell "Nov 26, 2026" [ref=e2068]
+              - cell "$7,210.70" [ref=e2069]
+              - 'cell "Claim status: Submitted" [ref=e2070]':
+                - 'status "Claim status: Submitted" [ref=e2071]': Submitted
+              - cell "Update Status View Details" [ref=e2072]:
+                - generic [ref=e2073]:
+                  - combobox "Update status for claim a8204dc7" [ref=e2074]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2075]
+            - 'row "a3415b60 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,935.67 Claim status: Under Review Update Status View Details" [ref=e2076]':
+              - cell "a3415b60 Copy full Claim ID" [ref=e2077]:
+                - generic [ref=e2078]:
+                  - code [ref=e2079]: a3415b60
+                  - button "Copy full Claim ID" [ref=e2080]:
+                    - img [ref=e2081]
+              - cell "9c630e7c Copy full User ID" [ref=e2084]:
+                - generic [ref=e2085]:
+                  - code [ref=e2086]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2087]:
+                    - img [ref=e2088]
+              - cell "Nov 26, 2026" [ref=e2091]
+              - cell "$5,935.67" [ref=e2092]
+              - 'cell "Claim status: Under Review" [ref=e2093]':
+                - 'status "Claim status: Under Review" [ref=e2094]': Under Review
+              - cell "Update Status View Details" [ref=e2095]:
+                - generic [ref=e2096]:
+                  - combobox "Update status for claim a3415b60" [ref=e2097]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e2098]
+            - 'row "afe67f89 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,509.76 Claim status: Under Review Update Status View Details" [ref=e2099]':
+              - cell "afe67f89 Copy full Claim ID" [ref=e2100]:
+                - generic [ref=e2101]:
+                  - code [ref=e2102]: afe67f89
+                  - button "Copy full Claim ID" [ref=e2103]:
+                    - img [ref=e2104]
+              - cell "9c630e7c Copy full User ID" [ref=e2107]:
+                - generic [ref=e2108]:
+                  - code [ref=e2109]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2110]:
+                    - img [ref=e2111]
+              - cell "Nov 26, 2026" [ref=e2114]
+              - cell "$7,509.76" [ref=e2115]
+              - 'cell "Claim status: Under Review" [ref=e2116]':
+                - 'status "Claim status: Under Review" [ref=e2117]': Under Review
+              - cell "Update Status View Details" [ref=e2118]:
+                - generic [ref=e2119]:
+                  - combobox "Update status for claim afe67f89" [ref=e2120]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e2121]
+            - 'row "472813f8 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,302.59 Claim status: Submitted Update Status View Details" [ref=e2122]':
+              - cell "472813f8 Copy full Claim ID" [ref=e2123]:
+                - generic [ref=e2124]:
+                  - code [ref=e2125]: 472813f8
+                  - button "Copy full Claim ID" [ref=e2126]:
+                    - img [ref=e2127]
+              - cell "9c630e7c Copy full User ID" [ref=e2130]:
+                - generic [ref=e2131]:
+                  - code [ref=e2132]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2133]:
+                    - img [ref=e2134]
+              - cell "Nov 26, 2026" [ref=e2137]
+              - cell "$5,302.59" [ref=e2138]
+              - 'cell "Claim status: Submitted" [ref=e2139]':
+                - 'status "Claim status: Submitted" [ref=e2140]': Submitted
+              - cell "Update Status View Details" [ref=e2141]:
+                - generic [ref=e2142]:
+                  - combobox "Update status for claim 472813f8" [ref=e2143]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2144]
+            - 'row "b91fbcf3 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,147.26 Claim status: Rejected Update Status View Details" [ref=e2145]':
+              - cell "b91fbcf3 Copy full Claim ID" [ref=e2146]:
+                - generic [ref=e2147]:
+                  - code [ref=e2148]: b91fbcf3
+                  - button "Copy full Claim ID" [ref=e2149]:
+                    - img [ref=e2150]
+              - cell "9c630e7c Copy full User ID" [ref=e2153]:
+                - generic [ref=e2154]:
+                  - code [ref=e2155]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2156]:
+                    - img [ref=e2157]
+              - cell "Nov 26, 2026" [ref=e2160]
+              - cell "$5,147.26" [ref=e2161]
+              - 'cell "Claim status: Rejected" [ref=e2162]':
+                - 'status "Claim status: Rejected" [ref=e2163]': Rejected
+              - cell "Update Status View Details" [ref=e2164]:
+                - generic [ref=e2165]:
+                  - combobox "Update status for claim b91fbcf3" [ref=e2166]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Closed"
+                  - button "View Details" [ref=e2167]
+            - 'row "3a52dd84 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,080.64 Claim status: Submitted Update Status View Details" [ref=e2168]':
+              - cell "3a52dd84 Copy full Claim ID" [ref=e2169]:
+                - generic [ref=e2170]:
+                  - code [ref=e2171]: 3a52dd84
+                  - button "Copy full Claim ID" [ref=e2172]:
+                    - img [ref=e2173]
+              - cell "9c630e7c Copy full User ID" [ref=e2176]:
+                - generic [ref=e2177]:
+                  - code [ref=e2178]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2179]:
+                    - img [ref=e2180]
+              - cell "Nov 26, 2026" [ref=e2183]
+              - cell "$6,080.64" [ref=e2184]
+              - 'cell "Claim status: Submitted" [ref=e2185]':
+                - 'status "Claim status: Submitted" [ref=e2186]': Submitted
+              - cell "Update Status View Details" [ref=e2187]:
+                - generic [ref=e2188]:
+                  - combobox "Update status for claim 3a52dd84" [ref=e2189]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2190]
+            - 'row "ac362c9a Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,011.15 Claim status: Submitted Update Status View Details" [ref=e2191]':
+              - cell "ac362c9a Copy full Claim ID" [ref=e2192]:
+                - generic [ref=e2193]:
+                  - code [ref=e2194]: ac362c9a
+                  - button "Copy full Claim ID" [ref=e2195]:
+                    - img [ref=e2196]
+              - cell "9c630e7c Copy full User ID" [ref=e2199]:
+                - generic [ref=e2200]:
+                  - code [ref=e2201]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2202]:
+                    - img [ref=e2203]
+              - cell "Nov 26, 2026" [ref=e2206]
+              - cell "$5,011.15" [ref=e2207]
+              - 'cell "Claim status: Submitted" [ref=e2208]':
+                - 'status "Claim status: Submitted" [ref=e2209]': Submitted
+              - cell "Update Status View Details" [ref=e2210]:
+                - generic [ref=e2211]:
+                  - combobox "Update status for claim ac362c9a" [ref=e2212]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2213]
+            - 'row "2c72cdff Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,745.65 Claim status: Closed No status transitions available View Details" [ref=e2214]':
+              - cell "2c72cdff Copy full Claim ID" [ref=e2215]:
+                - generic [ref=e2216]:
+                  - code [ref=e2217]: 2c72cdff
+                  - button "Copy full Claim ID" [ref=e2218]:
+                    - img [ref=e2219]
+              - cell "9c630e7c Copy full User ID" [ref=e2222]:
+                - generic [ref=e2223]:
+                  - code [ref=e2224]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2225]:
+                    - img [ref=e2226]
+              - cell "Nov 26, 2026" [ref=e2229]
+              - cell "$5,745.65" [ref=e2230]
+              - 'cell "Claim status: Closed" [ref=e2231]':
+                - 'status "Claim status: Closed" [ref=e2232]': Closed
+              - cell "No status transitions available View Details" [ref=e2233]:
+                - generic [ref=e2234]:
+                  - generic "No status transitions available" [ref=e2235]: "--"
+                  - button "View Details" [ref=e2236]
+            - 'row "01d93a4d Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,025.13 Claim status: Submitted Update Status View Details" [ref=e2237]':
+              - cell "01d93a4d Copy full Claim ID" [ref=e2238]:
+                - generic [ref=e2239]:
+                  - code [ref=e2240]: 01d93a4d
+                  - button "Copy full Claim ID" [ref=e2241]:
+                    - img [ref=e2242]
+              - cell "9c630e7c Copy full User ID" [ref=e2245]:
+                - generic [ref=e2246]:
+                  - code [ref=e2247]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2248]:
+                    - img [ref=e2249]
+              - cell "Nov 26, 2026" [ref=e2252]
+              - cell "$7,025.13" [ref=e2253]
+              - 'cell "Claim status: Submitted" [ref=e2254]':
+                - 'status "Claim status: Submitted" [ref=e2255]': Submitted
+              - cell "Update Status View Details" [ref=e2256]:
+                - generic [ref=e2257]:
+                  - combobox "Update status for claim 01d93a4d" [ref=e2258]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2259]
+            - 'row "a25b3075 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,594.26 Claim status: Submitted Update Status View Details" [ref=e2260]':
+              - cell "a25b3075 Copy full Claim ID" [ref=e2261]:
+                - generic [ref=e2262]:
+                  - code [ref=e2263]: a25b3075
+                  - button "Copy full Claim ID" [ref=e2264]:
+                    - img [ref=e2265]
+              - cell "9c630e7c Copy full User ID" [ref=e2268]:
+                - generic [ref=e2269]:
+                  - code [ref=e2270]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2271]:
+                    - img [ref=e2272]
+              - cell "Nov 26, 2026" [ref=e2275]
+              - cell "$7,594.26" [ref=e2276]
+              - 'cell "Claim status: Submitted" [ref=e2277]':
+                - 'status "Claim status: Submitted" [ref=e2278]': Submitted
+              - cell "Update Status View Details" [ref=e2279]:
+                - generic [ref=e2280]:
+                  - combobox "Update status for claim a25b3075" [ref=e2281]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2282]
+            - 'row "52722b5a Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,314.59 Claim status: Submitted Update Status View Details" [ref=e2283]':
+              - cell "52722b5a Copy full Claim ID" [ref=e2284]:
+                - generic [ref=e2285]:
+                  - code [ref=e2286]: 52722b5a
+                  - button "Copy full Claim ID" [ref=e2287]:
+                    - img [ref=e2288]
+              - cell "9c630e7c Copy full User ID" [ref=e2291]:
+                - generic [ref=e2292]:
+                  - code [ref=e2293]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2294]:
+                    - img [ref=e2295]
+              - cell "Nov 26, 2026" [ref=e2298]
+              - cell "$8,314.59" [ref=e2299]
+              - 'cell "Claim status: Submitted" [ref=e2300]':
+                - 'status "Claim status: Submitted" [ref=e2301]': Submitted
+              - cell "Update Status View Details" [ref=e2302]:
+                - generic [ref=e2303]:
+                  - combobox "Update status for claim 52722b5a" [ref=e2304]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2305]
+            - 'row "8e38d103 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,701.96 Claim status: Submitted Update Status View Details" [ref=e2306]':
+              - cell "8e38d103 Copy full Claim ID" [ref=e2307]:
+                - generic [ref=e2308]:
+                  - code [ref=e2309]: 8e38d103
+                  - button "Copy full Claim ID" [ref=e2310]:
+                    - img [ref=e2311]
+              - cell "9c630e7c Copy full User ID" [ref=e2314]:
+                - generic [ref=e2315]:
+                  - code [ref=e2316]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2317]:
+                    - img [ref=e2318]
+              - cell "Nov 26, 2026" [ref=e2321]
+              - cell "$5,701.96" [ref=e2322]
+              - 'cell "Claim status: Submitted" [ref=e2323]':
+                - 'status "Claim status: Submitted" [ref=e2324]': Submitted
+              - cell "Update Status View Details" [ref=e2325]:
+                - generic [ref=e2326]:
+                  - combobox "Update status for claim 8e38d103" [ref=e2327]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2328]
+            - 'row "b3a16e8a Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,941.81 Claim status: Under Review Update Status View Details" [ref=e2329]':
+              - cell "b3a16e8a Copy full Claim ID" [ref=e2330]:
+                - generic [ref=e2331]:
+                  - code [ref=e2332]: b3a16e8a
+                  - button "Copy full Claim ID" [ref=e2333]:
+                    - img [ref=e2334]
+              - cell "9c630e7c Copy full User ID" [ref=e2337]:
+                - generic [ref=e2338]:
+                  - code [ref=e2339]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2340]:
+                    - img [ref=e2341]
+              - cell "Nov 26, 2026" [ref=e2344]
+              - cell "$8,941.81" [ref=e2345]
+              - 'cell "Claim status: Under Review" [ref=e2346]':
+                - 'status "Claim status: Under Review" [ref=e2347]': Under Review
+              - cell "Update Status View Details" [ref=e2348]:
+                - generic [ref=e2349]:
+                  - combobox "Update status for claim b3a16e8a" [ref=e2350]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e2351]
+            - 'row "817694bc Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,155.65 Claim status: Under Review Update Status View Details" [ref=e2352]':
+              - cell "817694bc Copy full Claim ID" [ref=e2353]:
+                - generic [ref=e2354]:
+                  - code [ref=e2355]: 817694bc
+                  - button "Copy full Claim ID" [ref=e2356]:
+                    - img [ref=e2357]
+              - cell "9c630e7c Copy full User ID" [ref=e2360]:
+                - generic [ref=e2361]:
+                  - code [ref=e2362]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2363]:
+                    - img [ref=e2364]
+              - cell "Nov 26, 2026" [ref=e2367]
+              - cell "$8,155.65" [ref=e2368]
+              - 'cell "Claim status: Under Review" [ref=e2369]':
+                - 'status "Claim status: Under Review" [ref=e2370]': Under Review
+              - cell "Update Status View Details" [ref=e2371]:
+                - generic [ref=e2372]:
+                  - combobox "Update status for claim 817694bc" [ref=e2373]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e2374]
+            - 'row "3e467b88 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,209.42 Claim status: Submitted Update Status View Details" [ref=e2375]':
+              - cell "3e467b88 Copy full Claim ID" [ref=e2376]:
+                - generic [ref=e2377]:
+                  - code [ref=e2378]: 3e467b88
+                  - button "Copy full Claim ID" [ref=e2379]:
+                    - img [ref=e2380]
+              - cell "9c630e7c Copy full User ID" [ref=e2383]:
+                - generic [ref=e2384]:
+                  - code [ref=e2385]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2386]:
+                    - img [ref=e2387]
+              - cell "Nov 26, 2026" [ref=e2390]
+              - cell "$5,209.42" [ref=e2391]
+              - 'cell "Claim status: Submitted" [ref=e2392]':
+                - 'status "Claim status: Submitted" [ref=e2393]': Submitted
+              - cell "Update Status View Details" [ref=e2394]:
+                - generic [ref=e2395]:
+                  - combobox "Update status for claim 3e467b88" [ref=e2396]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2397]
+            - 'row "9ed819c2 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,792.78 Claim status: Rejected Update Status View Details" [ref=e2398]':
+              - cell "9ed819c2 Copy full Claim ID" [ref=e2399]:
+                - generic [ref=e2400]:
+                  - code [ref=e2401]: 9ed819c2
+                  - button "Copy full Claim ID" [ref=e2402]:
+                    - img [ref=e2403]
+              - cell "9c630e7c Copy full User ID" [ref=e2406]:
+                - generic [ref=e2407]:
+                  - code [ref=e2408]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2409]:
+                    - img [ref=e2410]
+              - cell "Nov 26, 2026" [ref=e2413]
+              - cell "$8,792.78" [ref=e2414]
+              - 'cell "Claim status: Rejected" [ref=e2415]':
+                - 'status "Claim status: Rejected" [ref=e2416]': Rejected
+              - cell "Update Status View Details" [ref=e2417]:
+                - generic [ref=e2418]:
+                  - combobox "Update status for claim 9ed819c2" [ref=e2419]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Closed"
+                  - button "View Details" [ref=e2420]
+            - 'row "5fd54fe7 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,798.44 Claim status: Submitted Update Status View Details" [ref=e2421]':
+              - cell "5fd54fe7 Copy full Claim ID" [ref=e2422]:
+                - generic [ref=e2423]:
+                  - code [ref=e2424]: 5fd54fe7
+                  - button "Copy full Claim ID" [ref=e2425]:
+                    - img [ref=e2426]
+              - cell "9c630e7c Copy full User ID" [ref=e2429]:
+                - generic [ref=e2430]:
+                  - code [ref=e2431]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2432]:
+                    - img [ref=e2433]
+              - cell "Nov 26, 2026" [ref=e2436]
+              - cell "$7,798.44" [ref=e2437]
+              - 'cell "Claim status: Submitted" [ref=e2438]':
+                - 'status "Claim status: Submitted" [ref=e2439]': Submitted
+              - cell "Update Status View Details" [ref=e2440]:
+                - generic [ref=e2441]:
+                  - combobox "Update status for claim 5fd54fe7" [ref=e2442]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2443]
+            - 'row "f6ca4fe9 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,632.14 Claim status: Submitted Update Status View Details" [ref=e2444]':
+              - cell "f6ca4fe9 Copy full Claim ID" [ref=e2445]:
+                - generic [ref=e2446]:
+                  - code [ref=e2447]: f6ca4fe9
+                  - button "Copy full Claim ID" [ref=e2448]:
+                    - img [ref=e2449]
+              - cell "9c630e7c Copy full User ID" [ref=e2452]:
+                - generic [ref=e2453]:
+                  - code [ref=e2454]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2455]:
+                    - img [ref=e2456]
+              - cell "Nov 26, 2026" [ref=e2459]
+              - cell "$7,632.14" [ref=e2460]
+              - 'cell "Claim status: Submitted" [ref=e2461]':
+                - 'status "Claim status: Submitted" [ref=e2462]': Submitted
+              - cell "Update Status View Details" [ref=e2463]:
+                - generic [ref=e2464]:
+                  - combobox "Update status for claim f6ca4fe9" [ref=e2465]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2466]
+            - 'row "3c521f45 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,707.73 Claim status: Closed No status transitions available View Details" [ref=e2467]':
+              - cell "3c521f45 Copy full Claim ID" [ref=e2468]:
+                - generic [ref=e2469]:
+                  - code [ref=e2470]: 3c521f45
+                  - button "Copy full Claim ID" [ref=e2471]:
+                    - img [ref=e2472]
+              - cell "9c630e7c Copy full User ID" [ref=e2475]:
+                - generic [ref=e2476]:
+                  - code [ref=e2477]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2478]:
+                    - img [ref=e2479]
+              - cell "Nov 26, 2026" [ref=e2482]
+              - cell "$8,707.73" [ref=e2483]
+              - 'cell "Claim status: Closed" [ref=e2484]':
+                - 'status "Claim status: Closed" [ref=e2485]': Closed
+              - cell "No status transitions available View Details" [ref=e2486]:
+                - generic [ref=e2487]:
+                  - generic "No status transitions available" [ref=e2488]: "--"
+                  - button "View Details" [ref=e2489]
+            - 'row "c541c453 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,016.31 Claim status: Submitted Update Status View Details" [ref=e2490]':
+              - cell "c541c453 Copy full Claim ID" [ref=e2491]:
+                - generic [ref=e2492]:
+                  - code [ref=e2493]: c541c453
+                  - button "Copy full Claim ID" [ref=e2494]:
+                    - img [ref=e2495]
+              - cell "9c630e7c Copy full User ID" [ref=e2498]:
+                - generic [ref=e2499]:
+                  - code [ref=e2500]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2501]:
+                    - img [ref=e2502]
+              - cell "Nov 26, 2026" [ref=e2505]
+              - cell "$7,016.31" [ref=e2506]
+              - 'cell "Claim status: Submitted" [ref=e2507]':
+                - 'status "Claim status: Submitted" [ref=e2508]': Submitted
+              - cell "Update Status View Details" [ref=e2509]:
+                - generic [ref=e2510]:
+                  - combobox "Update status for claim c541c453" [ref=e2511]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2512]
+            - 'row "cec89a43 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,019.75 Claim status: Submitted Update Status View Details" [ref=e2513]':
+              - cell "cec89a43 Copy full Claim ID" [ref=e2514]:
+                - generic [ref=e2515]:
+                  - code [ref=e2516]: cec89a43
+                  - button "Copy full Claim ID" [ref=e2517]:
+                    - img [ref=e2518]
+              - cell "9c630e7c Copy full User ID" [ref=e2521]:
+                - generic [ref=e2522]:
+                  - code [ref=e2523]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2524]:
+                    - img [ref=e2525]
+              - cell "Nov 26, 2026" [ref=e2528]
+              - cell "$7,019.75" [ref=e2529]
+              - 'cell "Claim status: Submitted" [ref=e2530]':
+                - 'status "Claim status: Submitted" [ref=e2531]': Submitted
+              - cell "Update Status View Details" [ref=e2532]:
+                - generic [ref=e2533]:
+                  - combobox "Update status for claim cec89a43" [ref=e2534]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2535]
+            - 'row "7da4ccc7 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,604.20 Claim status: Submitted Update Status View Details" [ref=e2536]':
+              - cell "7da4ccc7 Copy full Claim ID" [ref=e2537]:
+                - generic [ref=e2538]:
+                  - code [ref=e2539]: 7da4ccc7
+                  - button "Copy full Claim ID" [ref=e2540]:
+                    - img [ref=e2541]
+              - cell "9c630e7c Copy full User ID" [ref=e2544]:
+                - generic [ref=e2545]:
+                  - code [ref=e2546]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2547]:
+                    - img [ref=e2548]
+              - cell "Nov 26, 2026" [ref=e2551]
+              - cell "$8,604.20" [ref=e2552]
+              - 'cell "Claim status: Submitted" [ref=e2553]':
+                - 'status "Claim status: Submitted" [ref=e2554]': Submitted
+              - cell "Update Status View Details" [ref=e2555]:
+                - generic [ref=e2556]:
+                  - combobox "Update status for claim 7da4ccc7" [ref=e2557]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2558]
+            - 'row "3bb775d8 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,343.50 Claim status: Submitted Update Status View Details" [ref=e2559]':
+              - cell "3bb775d8 Copy full Claim ID" [ref=e2560]:
+                - generic [ref=e2561]:
+                  - code [ref=e2562]: 3bb775d8
+                  - button "Copy full Claim ID" [ref=e2563]:
+                    - img [ref=e2564]
+              - cell "9c630e7c Copy full User ID" [ref=e2567]:
+                - generic [ref=e2568]:
+                  - code [ref=e2569]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2570]:
+                    - img [ref=e2571]
+              - cell "Nov 26, 2026" [ref=e2574]
+              - cell "$6,343.50" [ref=e2575]
+              - 'cell "Claim status: Submitted" [ref=e2576]':
+                - 'status "Claim status: Submitted" [ref=e2577]': Submitted
+              - cell "Update Status View Details" [ref=e2578]:
+                - generic [ref=e2579]:
+                  - combobox "Update status for claim 3bb775d8" [ref=e2580]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2581]
+            - 'row "c0630ef3 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,183.64 Claim status: Under Review Update Status View Details" [ref=e2582]':
+              - cell "c0630ef3 Copy full Claim ID" [ref=e2583]:
+                - generic [ref=e2584]:
+                  - code [ref=e2585]: c0630ef3
+                  - button "Copy full Claim ID" [ref=e2586]:
+                    - img [ref=e2587]
+              - cell "9c630e7c Copy full User ID" [ref=e2590]:
+                - generic [ref=e2591]:
+                  - code [ref=e2592]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2593]:
+                    - img [ref=e2594]
+              - cell "Nov 26, 2026" [ref=e2597]
+              - cell "$5,183.64" [ref=e2598]
+              - 'cell "Claim status: Under Review" [ref=e2599]':
+                - 'status "Claim status: Under Review" [ref=e2600]': Under Review
+              - cell "Update Status View Details" [ref=e2601]:
+                - generic [ref=e2602]:
+                  - combobox "Update status for claim c0630ef3" [ref=e2603]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e2604]
+            - 'row "f07ed76d Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,773.25 Claim status: Under Review Update Status View Details" [ref=e2605]':
+              - cell "f07ed76d Copy full Claim ID" [ref=e2606]:
+                - generic [ref=e2607]:
+                  - code [ref=e2608]: f07ed76d
+                  - button "Copy full Claim ID" [ref=e2609]:
+                    - img [ref=e2610]
+              - cell "9c630e7c Copy full User ID" [ref=e2613]:
+                - generic [ref=e2614]:
+                  - code [ref=e2615]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2616]:
+                    - img [ref=e2617]
+              - cell "Nov 26, 2026" [ref=e2620]
+              - cell "$7,773.25" [ref=e2621]
+              - 'cell "Claim status: Under Review" [ref=e2622]':
+                - 'status "Claim status: Under Review" [ref=e2623]': Under Review
+              - cell "Update Status View Details" [ref=e2624]:
+                - generic [ref=e2625]:
+                  - combobox "Update status for claim f07ed76d" [ref=e2626]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Approved"
+                    - option "Rejected"
+                    - option "Submitted"
+                  - button "View Details" [ref=e2627]
+            - 'row "975127cc Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,872.62 Claim status: Submitted Update Status View Details" [ref=e2628]':
+              - cell "975127cc Copy full Claim ID" [ref=e2629]:
+                - generic [ref=e2630]:
+                  - code [ref=e2631]: 975127cc
+                  - button "Copy full Claim ID" [ref=e2632]:
+                    - img [ref=e2633]
+              - cell "9c630e7c Copy full User ID" [ref=e2636]:
+                - generic [ref=e2637]:
+                  - code [ref=e2638]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2639]:
+                    - img [ref=e2640]
+              - cell "Nov 26, 2026" [ref=e2643]
+              - cell "$6,872.62" [ref=e2644]
+              - 'cell "Claim status: Submitted" [ref=e2645]':
+                - 'status "Claim status: Submitted" [ref=e2646]': Submitted
+              - cell "Update Status View Details" [ref=e2647]:
+                - generic [ref=e2648]:
+                  - combobox "Update status for claim 975127cc" [ref=e2649]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2650]
+            - 'row "2cfe4122 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,623.58 Claim status: Rejected Update Status View Details" [ref=e2651]':
+              - cell "2cfe4122 Copy full Claim ID" [ref=e2652]:
+                - generic [ref=e2653]:
+                  - code [ref=e2654]: 2cfe4122
+                  - button "Copy full Claim ID" [ref=e2655]:
+                    - img [ref=e2656]
+              - cell "9c630e7c Copy full User ID" [ref=e2659]:
+                - generic [ref=e2660]:
+                  - code [ref=e2661]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2662]:
+                    - img [ref=e2663]
+              - cell "Nov 26, 2026" [ref=e2666]
+              - cell "$5,623.58" [ref=e2667]
+              - 'cell "Claim status: Rejected" [ref=e2668]':
+                - 'status "Claim status: Rejected" [ref=e2669]': Rejected
+              - cell "Update Status View Details" [ref=e2670]:
+                - generic [ref=e2671]:
+                  - combobox "Update status for claim 2cfe4122" [ref=e2672]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Closed"
+                  - button "View Details" [ref=e2673]
+            - 'row "4889bbf7 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,010.17 Claim status: Submitted Update Status View Details" [ref=e2674]':
+              - cell "4889bbf7 Copy full Claim ID" [ref=e2675]:
+                - generic [ref=e2676]:
+                  - code [ref=e2677]: 4889bbf7
+                  - button "Copy full Claim ID" [ref=e2678]:
+                    - img [ref=e2679]
+              - cell "9c630e7c Copy full User ID" [ref=e2682]:
+                - generic [ref=e2683]:
+                  - code [ref=e2684]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2685]:
+                    - img [ref=e2686]
+              - cell "Nov 26, 2026" [ref=e2689]
+              - cell "$7,010.17" [ref=e2690]
+              - 'cell "Claim status: Submitted" [ref=e2691]':
+                - 'status "Claim status: Submitted" [ref=e2692]': Submitted
+              - cell "Update Status View Details" [ref=e2693]:
+                - generic [ref=e2694]:
+                  - combobox "Update status for claim 4889bbf7" [ref=e2695]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2696]
+            - 'row "a4577978 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,859.31 Claim status: Submitted Update Status View Details" [ref=e2697]':
+              - cell "a4577978 Copy full Claim ID" [ref=e2698]:
+                - generic [ref=e2699]:
+                  - code [ref=e2700]: a4577978
+                  - button "Copy full Claim ID" [ref=e2701]:
+                    - img [ref=e2702]
+              - cell "9c630e7c Copy full User ID" [ref=e2705]:
+                - generic [ref=e2706]:
+                  - code [ref=e2707]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2708]:
+                    - img [ref=e2709]
+              - cell "Nov 26, 2026" [ref=e2712]
+              - cell "$5,859.31" [ref=e2713]
+              - 'cell "Claim status: Submitted" [ref=e2714]':
+                - 'status "Claim status: Submitted" [ref=e2715]': Submitted
+              - cell "Update Status View Details" [ref=e2716]:
+                - generic [ref=e2717]:
+                  - combobox "Update status for claim a4577978" [ref=e2718]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2719]
+            - 'row "2560e04b Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,685.97 Claim status: Closed No status transitions available View Details" [ref=e2720]':
+              - cell "2560e04b Copy full Claim ID" [ref=e2721]:
+                - generic [ref=e2722]:
+                  - code [ref=e2723]: 2560e04b
+                  - button "Copy full Claim ID" [ref=e2724]:
+                    - img [ref=e2725]
+              - cell "9c630e7c Copy full User ID" [ref=e2728]:
+                - generic [ref=e2729]:
+                  - code [ref=e2730]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2731]:
+                    - img [ref=e2732]
+              - cell "Nov 26, 2026" [ref=e2735]
+              - cell "$6,685.97" [ref=e2736]
+              - 'cell "Claim status: Closed" [ref=e2737]':
+                - 'status "Claim status: Closed" [ref=e2738]': Closed
+              - cell "No status transitions available View Details" [ref=e2739]:
+                - generic [ref=e2740]:
+                  - generic "No status transitions available" [ref=e2741]: "--"
+                  - button "View Details" [ref=e2742]
+            - 'row "29f0f710 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,682.53 Claim status: Submitted Update Status View Details" [ref=e2743]':
+              - cell "29f0f710 Copy full Claim ID" [ref=e2744]:
+                - generic [ref=e2745]:
+                  - code [ref=e2746]: 29f0f710
+                  - button "Copy full Claim ID" [ref=e2747]:
+                    - img [ref=e2748]
+              - cell "9c630e7c Copy full User ID" [ref=e2751]:
+                - generic [ref=e2752]:
+                  - code [ref=e2753]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2754]:
+                    - img [ref=e2755]
+              - cell "Nov 26, 2026" [ref=e2758]
+              - cell "$8,682.53" [ref=e2759]
+              - 'cell "Claim status: Submitted" [ref=e2760]':
+                - 'status "Claim status: Submitted" [ref=e2761]': Submitted
+              - cell "Update Status View Details" [ref=e2762]:
+                - generic [ref=e2763]:
+                  - combobox "Update status for claim 29f0f710" [ref=e2764]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2765]
+            - 'row "8582e4c9 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,705.75 Claim status: Submitted Update Status View Details" [ref=e2766]':
+              - cell "8582e4c9 Copy full Claim ID" [ref=e2767]:
+                - generic [ref=e2768]:
+                  - code [ref=e2769]: 8582e4c9
+                  - button "Copy full Claim ID" [ref=e2770]:
+                    - img [ref=e2771]
+              - cell "9c630e7c Copy full User ID" [ref=e2774]:
+                - generic [ref=e2775]:
+                  - code [ref=e2776]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2777]:
+                    - img [ref=e2778]
+              - cell "Nov 26, 2026" [ref=e2781]
+              - cell "$8,705.75" [ref=e2782]
+              - 'cell "Claim status: Submitted" [ref=e2783]':
+                - 'status "Claim status: Submitted" [ref=e2784]': Submitted
+              - cell "Update Status View Details" [ref=e2785]:
+                - generic [ref=e2786]:
+                  - combobox "Update status for claim 8582e4c9" [ref=e2787]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2788]
+            - 'row "3fe34af9 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,250.38 Claim status: Submitted Update Status View Details" [ref=e2789]':
+              - cell "3fe34af9 Copy full Claim ID" [ref=e2790]:
+                - generic [ref=e2791]:
+                  - code [ref=e2792]: 3fe34af9
+                  - button "Copy full Claim ID" [ref=e2793]:
+                    - img [ref=e2794]
+              - cell "9c630e7c Copy full User ID" [ref=e2797]:
+                - generic [ref=e2798]:
+                  - code [ref=e2799]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2800]:
+                    - img [ref=e2801]
+              - cell "Nov 26, 2026" [ref=e2804]
+              - cell "$6,250.38" [ref=e2805]
+              - 'cell "Claim status: Submitted" [ref=e2806]':
+                - 'status "Claim status: Submitted" [ref=e2807]': Submitted
+              - cell "Update Status View Details" [ref=e2808]:
+                - generic [ref=e2809]:
+                  - combobox "Update status for claim 3fe34af9" [ref=e2810]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2811]
+            - 'row "f34d7134 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,066.54 Claim status: Rejected Update Status View Details" [ref=e2812]':
+              - cell "f34d7134 Copy full Claim ID" [ref=e2813]:
+                - generic [ref=e2814]:
+                  - code [ref=e2815]: f34d7134
+                  - button "Copy full Claim ID" [ref=e2816]:
+                    - img [ref=e2817]
+              - cell "9c630e7c Copy full User ID" [ref=e2820]:
+                - generic [ref=e2821]:
+                  - code [ref=e2822]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2823]:
+                    - img [ref=e2824]
+              - cell "Nov 26, 2026" [ref=e2827]
+              - cell "$5,066.54" [ref=e2828]
+              - 'cell "Claim status: Rejected" [ref=e2829]':
+                - 'status "Claim status: Rejected" [ref=e2830]': Rejected
+              - cell "Update Status View Details" [ref=e2831]:
+                - generic [ref=e2832]:
+                  - combobox "Update status for claim f34d7134" [ref=e2833]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Closed"
+                  - button "View Details" [ref=e2834]
+            - 'row "105970de Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,417.34 Claim status: Submitted Update Status View Details" [ref=e2835]':
+              - cell "105970de Copy full Claim ID" [ref=e2836]:
+                - generic [ref=e2837]:
+                  - code [ref=e2838]: 105970de
+                  - button "Copy full Claim ID" [ref=e2839]:
+                    - img [ref=e2840]
+              - cell "9c630e7c Copy full User ID" [ref=e2843]:
+                - generic [ref=e2844]:
+                  - code [ref=e2845]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2846]:
+                    - img [ref=e2847]
+              - cell "Nov 26, 2026" [ref=e2850]
+              - cell "$8,417.34" [ref=e2851]
+              - 'cell "Claim status: Submitted" [ref=e2852]':
+                - 'status "Claim status: Submitted" [ref=e2853]': Submitted
+              - cell "Update Status View Details" [ref=e2854]:
+                - generic [ref=e2855]:
+                  - combobox "Update status for claim 105970de" [ref=e2856]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2857]
+            - 'row "f5728a8c Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,205.51 Claim status: Submitted Update Status View Details" [ref=e2858]':
+              - cell "f5728a8c Copy full Claim ID" [ref=e2859]:
+                - generic [ref=e2860]:
+                  - code [ref=e2861]: f5728a8c
+                  - button "Copy full Claim ID" [ref=e2862]:
+                    - img [ref=e2863]
+              - cell "9c630e7c Copy full User ID" [ref=e2866]:
+                - generic [ref=e2867]:
+                  - code [ref=e2868]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2869]:
+                    - img [ref=e2870]
+              - cell "Nov 26, 2026" [ref=e2873]
+              - cell "$6,205.51" [ref=e2874]
+              - 'cell "Claim status: Submitted" [ref=e2875]':
+                - 'status "Claim status: Submitted" [ref=e2876]': Submitted
+              - cell "Update Status View Details" [ref=e2877]:
+                - generic [ref=e2878]:
+                  - combobox "Update status for claim f5728a8c" [ref=e2879]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2880]
+            - 'row "39d27289 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,296.66 Claim status: Closed No status transitions available View Details" [ref=e2881]':
+              - cell "39d27289 Copy full Claim ID" [ref=e2882]:
+                - generic [ref=e2883]:
+                  - code [ref=e2884]: 39d27289
+                  - button "Copy full Claim ID" [ref=e2885]:
+                    - img [ref=e2886]
+              - cell "9c630e7c Copy full User ID" [ref=e2889]:
+                - generic [ref=e2890]:
+                  - code [ref=e2891]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2892]:
+                    - img [ref=e2893]
+              - cell "Nov 26, 2026" [ref=e2896]
+              - cell "$8,296.66" [ref=e2897]
+              - 'cell "Claim status: Closed" [ref=e2898]':
+                - 'status "Claim status: Closed" [ref=e2899]': Closed
+              - cell "No status transitions available View Details" [ref=e2900]:
+                - generic [ref=e2901]:
+                  - generic "No status transitions available" [ref=e2902]: "--"
+                  - button "View Details" [ref=e2903]
+            - 'row "18ac86d6 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,387.22 Claim status: Submitted Update Status View Details" [ref=e2904]':
+              - cell "18ac86d6 Copy full Claim ID" [ref=e2905]:
+                - generic [ref=e2906]:
+                  - code [ref=e2907]: 18ac86d6
+                  - button "Copy full Claim ID" [ref=e2908]:
+                    - img [ref=e2909]
+              - cell "9c630e7c Copy full User ID" [ref=e2912]:
+                - generic [ref=e2913]:
+                  - code [ref=e2914]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2915]:
+                    - img [ref=e2916]
+              - cell "Nov 26, 2026" [ref=e2919]
+              - cell "$5,387.22" [ref=e2920]
+              - 'cell "Claim status: Submitted" [ref=e2921]':
+                - 'status "Claim status: Submitted" [ref=e2922]': Submitted
+              - cell "Update Status View Details" [ref=e2923]:
+                - generic [ref=e2924]:
+                  - combobox "Update status for claim 18ac86d6" [ref=e2925]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2926]
+            - 'row "e0a6eb8e Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,230.69 Claim status: Submitted Update Status View Details" [ref=e2927]':
+              - cell "e0a6eb8e Copy full Claim ID" [ref=e2928]:
+                - generic [ref=e2929]:
+                  - code [ref=e2930]: e0a6eb8e
+                  - button "Copy full Claim ID" [ref=e2931]:
+                    - img [ref=e2932]
+              - cell "9c630e7c Copy full User ID" [ref=e2935]:
+                - generic [ref=e2936]:
+                  - code [ref=e2937]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2938]:
+                    - img [ref=e2939]
+              - cell "Nov 26, 2026" [ref=e2942]
+              - cell "$5,230.69" [ref=e2943]
+              - 'cell "Claim status: Submitted" [ref=e2944]':
+                - 'status "Claim status: Submitted" [ref=e2945]': Submitted
+              - cell "Update Status View Details" [ref=e2946]:
+                - generic [ref=e2947]:
+                  - combobox "Update status for claim e0a6eb8e" [ref=e2948]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2949]
+            - 'row "58e6a3f9 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,812.75 Claim status: Submitted Update Status View Details" [ref=e2950]':
+              - cell "58e6a3f9 Copy full Claim ID" [ref=e2951]:
+                - generic [ref=e2952]:
+                  - code [ref=e2953]: 58e6a3f9
+                  - button "Copy full Claim ID" [ref=e2954]:
+                    - img [ref=e2955]
+              - cell "9c630e7c Copy full User ID" [ref=e2958]:
+                - generic [ref=e2959]:
+                  - code [ref=e2960]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2961]:
+                    - img [ref=e2962]
+              - cell "Nov 26, 2026" [ref=e2965]
+              - cell "$5,812.75" [ref=e2966]
+              - 'cell "Claim status: Submitted" [ref=e2967]':
+                - 'status "Claim status: Submitted" [ref=e2968]': Submitted
+              - cell "Update Status View Details" [ref=e2969]:
+                - generic [ref=e2970]:
+                  - combobox "Update status for claim 58e6a3f9" [ref=e2971]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e2972]
+            - 'row "ac6b105e Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $6,751.93 Claim status: Rejected Update Status View Details" [ref=e2973]':
+              - cell "ac6b105e Copy full Claim ID" [ref=e2974]:
+                - generic [ref=e2975]:
+                  - code [ref=e2976]: ac6b105e
+                  - button "Copy full Claim ID" [ref=e2977]:
+                    - img [ref=e2978]
+              - cell "9c630e7c Copy full User ID" [ref=e2981]:
+                - generic [ref=e2982]:
+                  - code [ref=e2983]: 9c630e7c
+                  - button "Copy full User ID" [ref=e2984]:
+                    - img [ref=e2985]
+              - cell "Nov 26, 2026" [ref=e2988]
+              - cell "$6,751.93" [ref=e2989]
+              - 'cell "Claim status: Rejected" [ref=e2990]':
+                - 'status "Claim status: Rejected" [ref=e2991]': Rejected
+              - cell "Update Status View Details" [ref=e2992]:
+                - generic [ref=e2993]:
+                  - combobox "Update status for claim ac6b105e" [ref=e2994]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Closed"
+                  - button "View Details" [ref=e2995]
+            - 'row "b6ebfab1 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,011.16 Claim status: Submitted Update Status View Details" [ref=e2996]':
+              - cell "b6ebfab1 Copy full Claim ID" [ref=e2997]:
+                - generic [ref=e2998]:
+                  - code [ref=e2999]: b6ebfab1
+                  - button "Copy full Claim ID" [ref=e3000]:
+                    - img [ref=e3001]
+              - cell "9c630e7c Copy full User ID" [ref=e3004]:
+                - generic [ref=e3005]:
+                  - code [ref=e3006]: 9c630e7c
+                  - button "Copy full User ID" [ref=e3007]:
+                    - img [ref=e3008]
+              - cell "Nov 26, 2026" [ref=e3011]
+              - cell "$8,011.16" [ref=e3012]
+              - 'cell "Claim status: Submitted" [ref=e3013]':
+                - 'status "Claim status: Submitted" [ref=e3014]': Submitted
+              - cell "Update Status View Details" [ref=e3015]:
+                - generic [ref=e3016]:
+                  - combobox "Update status for claim b6ebfab1" [ref=e3017]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e3018]
+            - 'row "3a60de75 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,242.64 Claim status: Submitted Update Status View Details" [ref=e3019]':
+              - cell "3a60de75 Copy full Claim ID" [ref=e3020]:
+                - generic [ref=e3021]:
+                  - code [ref=e3022]: 3a60de75
+                  - button "Copy full Claim ID" [ref=e3023]:
+                    - img [ref=e3024]
+              - cell "9c630e7c Copy full User ID" [ref=e3027]:
+                - generic [ref=e3028]:
+                  - code [ref=e3029]: 9c630e7c
+                  - button "Copy full User ID" [ref=e3030]:
+                    - img [ref=e3031]
+              - cell "Nov 26, 2026" [ref=e3034]
+              - cell "$7,242.64" [ref=e3035]
+              - 'cell "Claim status: Submitted" [ref=e3036]':
+                - 'status "Claim status: Submitted" [ref=e3037]': Submitted
+              - cell "Update Status View Details" [ref=e3038]:
+                - generic [ref=e3039]:
+                  - combobox "Update status for claim 3a60de75" [ref=e3040]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e3041]
+            - 'row "1e98577d Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $7,460.69 Claim status: Closed No status transitions available View Details" [ref=e3042]':
+              - cell "1e98577d Copy full Claim ID" [ref=e3043]:
+                - generic [ref=e3044]:
+                  - code [ref=e3045]: 1e98577d
+                  - button "Copy full Claim ID" [ref=e3046]:
+                    - img [ref=e3047]
+              - cell "9c630e7c Copy full User ID" [ref=e3050]:
+                - generic [ref=e3051]:
+                  - code [ref=e3052]: 9c630e7c
+                  - button "Copy full User ID" [ref=e3053]:
+                    - img [ref=e3054]
+              - cell "Nov 26, 2026" [ref=e3057]
+              - cell "$7,460.69" [ref=e3058]
+              - 'cell "Claim status: Closed" [ref=e3059]':
+                - 'status "Claim status: Closed" [ref=e3060]': Closed
+              - cell "No status transitions available View Details" [ref=e3061]:
+                - generic [ref=e3062]:
+                  - generic "No status transitions available" [ref=e3063]: "--"
+                  - button "View Details" [ref=e3064]
+            - 'row "1f15a28d Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $8,092.68 Claim status: Submitted Update Status View Details" [ref=e3065]':
+              - cell "1f15a28d Copy full Claim ID" [ref=e3066]:
+                - generic [ref=e3067]:
+                  - code [ref=e3068]: 1f15a28d
+                  - button "Copy full Claim ID" [ref=e3069]:
+                    - img [ref=e3070]
+              - cell "9c630e7c Copy full User ID" [ref=e3073]:
+                - generic [ref=e3074]:
+                  - code [ref=e3075]: 9c630e7c
+                  - button "Copy full User ID" [ref=e3076]:
+                    - img [ref=e3077]
+              - cell "Nov 26, 2026" [ref=e3080]
+              - cell "$8,092.68" [ref=e3081]
+              - 'cell "Claim status: Submitted" [ref=e3082]':
+                - 'status "Claim status: Submitted" [ref=e3083]': Submitted
+              - cell "Update Status View Details" [ref=e3084]:
+                - generic [ref=e3085]:
+                  - combobox "Update status for claim 1f15a28d" [ref=e3086]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e3087]
+            - 'row "0edaab29 Copy full Claim ID 9c630e7c Copy full User ID Nov 26, 2026 $5,561.14 Claim status: Submitted Update Status View Details" [ref=e3088]':
+              - cell "0edaab29 Copy full Claim ID" [ref=e3089]:
+                - generic [ref=e3090]:
+                  - code [ref=e3091]: 0edaab29
+                  - button "Copy full Claim ID" [ref=e3092]:
+                    - img [ref=e3093]
+              - cell "9c630e7c Copy full User ID" [ref=e3096]:
+                - generic [ref=e3097]:
+                  - code [ref=e3098]: 9c630e7c
+                  - button "Copy full User ID" [ref=e3099]:
+                    - img [ref=e3100]
+              - cell "Nov 26, 2026" [ref=e3103]
+              - cell "$5,561.14" [ref=e3104]
+              - 'cell "Claim status: Submitted" [ref=e3105]':
+                - 'status "Claim status: Submitted" [ref=e3106]': Submitted
+              - cell "Update Status View Details" [ref=e3107]:
+                - generic [ref=e3108]:
+                  - combobox "Update status for claim 0edaab29" [ref=e3109]:
+                    - option "Update Status" [disabled] [selected]
+                    - option "Under Review"
+                    - option "Rejected"
+                  - button "View Details" [ref=e3110]
+  - button "Open Next.js Dev Tools" [ref=e3116] [cursor=pointer]:
+    - img [ref=e3117]
+  - alert [ref=e3120]
+```
